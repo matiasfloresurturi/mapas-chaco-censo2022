@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Censo 2022 – Provincia del Chaco</title>
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- chroma.js para escalas de color -->
+  <script src="https://unpkg.com/chroma-js@2.4.2/chroma.min.js"></script>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ── HEADER ─────────────────────────────────────────────────── -->
+<header id="header">
+  <div class="logos">
+    <img id="logo-gobierno" src="assets/logo2.png" alt="Gobierno del Chaco"
+         onerror="this.style.display='none'" />
+  </div>
+
+  <div class="title-block">
+    <h1>Indicadores sociodemográficos</h1>
+    <p class="subtitle">Censo Nacional de Población, Hogares y Viviendas 2022 &nbsp;·&nbsp; Provincia del Chaco</p>
+  </div>
+
+  <div class="logos">
+    <img id="logo-chaco-datos" src="assets/logo1.png" alt="Chaco en Datos"
+         onerror="this.style.display='none'" />
+  </div>
+</header>
+
+<!-- ── FILTRO ──────────────────────────────────────────────────── -->
+<div id="filtro-bar">
+  <label for="select-indicador">Indicador a observar:</label>
+  <select id="select-indicador"></select>
+  <div id="valor-prov">Chaco: <span>—</span></div>
+</div>
+
+<!-- ── CONTENIDO PRINCIPAL ────────────────────────────────────── -->
+<div id="main">
+  <div id="map-wrap">
+    <div id="map"></div>
+  </div>
+
+  <aside id="panel">
+    <h2>Detalle por municipio</h2>
+    <p class="hint">Hacé click en un municipio del mapa para ver todos sus indicadores.</p>
+  </aside>
+</div>
+
+<!-- ── TABLA ──────────────────────────────────────────────────── -->
+<section id="tabla-section">
+  <h3>Datos agregados por municipio</h3>
+  <div id="tabla-wrap">
+    <table id="tabla">
+      <thead>
+        <tr>
+          <th>Municipio</th>
+          <th class="col-val">Indicador</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<script src="js/app.js"></script>
+</body>
+</html>

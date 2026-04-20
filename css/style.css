@@ -1,0 +1,197 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── HEADER ─────────────────────────────────────────────────────── */
+#header {
+  background: #00203a;
+  color: #fff;
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.4);
+  border-bottom: 3px solid #EC268F;
+}
+#header .logos { display: flex; align-items: center; gap: 12px; min-width: 140px; }
+#header .logos img { height: 56px; width: auto; object-fit: contain; }
+#header #logo-gobierno { height: 44px; background: #fff; border-radius: 6px; padding: 4px 8px; }
+#header #logo-chaco-datos { height: 70px; }
+#header .title-block { text-align: center; flex: 1; }
+#header h1 { font-size: 1.2rem; font-weight: 700; line-height: 1.3; letter-spacing: .01em; }
+#header .subtitle { font-size: .78rem; opacity: .75; margin-top: 3px; }
+
+/* ── FILTRO ──────────────────────────────────────────────────────── */
+#filtro-bar {
+  background: #f0f4f8;
+  border-bottom: 1px solid #d0d8e4;
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+#filtro-bar label { font-weight: 700; font-size: .9rem; white-space: nowrap; color: #00203a; }
+#select-indicador {
+  flex: 1;
+  max-width: 480px;
+  padding: 6px 10px;
+  border: 1px solid #5059bc;
+  border-radius: 6px;
+  font-size: .9rem;
+  background: #fff;
+  cursor: pointer;
+  color: #00203a;
+}
+#select-indicador:focus { outline: 2px solid #063565; }
+#valor-prov {
+  font-size: .85rem;
+  color: #555;
+  white-space: nowrap;
+}
+#valor-prov span { font-weight: 700; color: #063565; }
+
+/* ── CONTENEDOR PRINCIPAL ─────────────────────────────────────────── */
+#main {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 0;
+  flex: 1;
+  min-height: 0;
+}
+
+/* ── MAPA ────────────────────────────────────────────────────────── */
+#map-wrap {
+  position: relative;
+  min-height: 520px;
+  height: calc(100vh - 260px);
+}
+#map { width: 100%; height: 100%; }
+
+/* ── PANEL LATERAL ───────────────────────────────────────────────── */
+#panel {
+  background: #fff;
+  border-left: 1px solid #dce1e7;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: .85rem;
+}
+#panel h2 {
+  font-size: 1rem;
+  color: #00203a;
+  border-bottom: 2px solid #EC268F;
+  padding-bottom: 6px;
+}
+#panel .hint {
+  color: #888;
+  font-size: .8rem;
+  text-align: center;
+  margin-top: 24px;
+}
+#panel .ind-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  padding: 4px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+#panel .ind-label { color: #444; }
+#panel .ind-val   { font-weight: 700; color: #063565; white-space: nowrap; }
+#panel .ind-val.highlight { color: #EC268F; }
+
+#panel .desglose-title {
+  font-weight: 600;
+  font-size: .82rem;
+  color: #555;
+  margin: 8px 0 4px;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+#panel .bar-row {
+  margin-bottom: 5px;
+}
+#panel .bar-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: .78rem;
+  margin-bottom: 2px;
+}
+#panel .bar-track {
+  height: 7px;
+  background: #e8edf2;
+  border-radius: 4px;
+  overflow: hidden;
+}
+#panel .bar-fill {
+  height: 100%;
+  background: #5059bc;
+  border-radius: 4px;
+  transition: width .4s;
+}
+
+/* ── LEYENDA LEAFLET ─────────────────────────────────────────────── */
+.legend { background: #fff; padding: 8px 10px; border-radius: 6px; box-shadow: 0 1px 5px rgba(0,0,0,.2); font-size:.78rem; line-height:1.6; max-width: 220px; }
+.legend strong { display: block; margin-bottom: 4px; font-size: .8rem; }
+.legend i { display:inline-block; width:14px; height:14px; border-radius:2px; margin-right:5px; vertical-align:middle; }
+
+/* mover controles de zoom para no tapar leyenda */
+.leaflet-top.leaflet-left { top: 8px; left: 8px; }
+.leaflet-bottom.leaflet-left { bottom: 8px; left: 8px; }
+
+/* ── TABLA ───────────────────────────────────────────────────────── */
+#tabla-section {
+  padding: 20px 24px 32px;
+  background: #fff;
+  border-top: 1px solid #dce1e7;
+}
+#tabla-section h3 {
+  font-size: .95rem;
+  color: #00203a;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+#tabla-wrap {
+  overflow-x: auto;
+  max-height: 380px;
+  overflow-y: auto;
+}
+#tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .82rem;
+  min-width: 420px;
+}
+#tabla thead th {
+  background: #063565;
+  color: #fff;
+  padding: 8px 10px;
+  text-align: left;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+#tabla thead th.col-val { text-align: right; }
+#tabla tbody tr:nth-child(even) { background: #f7f9fc; }
+#tabla tbody tr:hover { background: #e8edf8; cursor: pointer; }
+#tabla tbody tr.prov-row td { background: #d0dff0; font-weight: 700; }
+#tabla tbody td { padding: 6px 10px; border-bottom: 1px solid #eaeef3; }
+#tabla tbody td.col-val { text-align: right; font-weight: 600; color: #063565; }
+
+/* ── RESPONSIVE ──────────────────────────────────────────────────── */
+@media (max-width: 720px) {
+  #main { grid-template-columns: 1fr; }
+  #panel { display: none; }
+  #map-wrap { height: 60vw; min-height: 300px; }
+}

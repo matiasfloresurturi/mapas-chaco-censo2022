@@ -1,0 +1,18 @@
+# Datos crudos (no van al repo público)
+*.xlsX
+*.xlsx
+*.xls
+*.dbf
+*.shp
+*.shx
+*.prj
+*.qpj
+Codgeo_Chaco_con_datos/
+logos/
+scripts/
+~$*
+
+# Sistema
+.DS_Store
+__pycache__/
+*.pyc

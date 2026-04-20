@@ -1,0 +1,5497 @@
+[
+  {
+    "id": "poblacion",
+    "label": "Población total",
+    "unidad": "habitantes",
+    "formato": "numero",
+    "tipo": "valor",
+    "valores": {
+      "__provincia__": 1124603,
+      "Avia Terai": 7349,
+      "Barranqueras": 59655,
+      "Basail": 3836,
+      "Campo Largo": 11405,
+      "Capitán Solari": 2661,
+      "Castelli": 31102,
+      "Charadai": 2357,
+      "Charata": 34493,
+      "Chorotis": 1404,
+      "Ciervo Petiso": 1252,
+      "Colonia Aborigen": 1269,
+      "Colonia Benítez": 5824,
+      "Colonia Elisa": 5745,
+      "Colonia Popular": 566,
+      "Colonia Unidas": 4297,
+      "Concepción del Bermejo": 6357,
+      "Corzuela": 12807,
+      "Cote Lai": 1694,
+      "Du Graty": 9652,
+      "El Espinillo": 1526,
+      "El Sauzalito": 7906,
+      "Enrique Urién": 776,
+      "Fontana": 40561,
+      "Fuerte Esperanza": 4227,
+      "Gancedo": 5829,
+      "General Capdevila": 443,
+      "General Pinedo": 16907,
+      "General San Martín": 35487,
+      "General Vedia": 3424,
+      "Hermoso Campo": 8310,
+      "Isla del Cerrito": 2326,
+      "La Clotilde": 4146,
+      "La Eduvigis": 1908,
+      "La Escondida": 4384,
+      "La Leonesa": 12750,
+      "La Tigra": 4562,
+      "La Verde": 3129,
+      "Laguna Blanca": 1045,
+      "Laguna Limpia": 1753,
+      "Lapachito": 1512,
+      "Las Breñas": 30223,
+      "Las Garcitas": 5993,
+      "Las Palmas": 6805,
+      "Los Frentones": 8161,
+      "Machagai": 31337,
+      "Makallé": 6036,
+      "Margarita Belén": 8441,
+      "Miraflores": 9898,
+      "Misión Nueva Pompeya": 5306,
+      "Napenay": 3194,
+      "Pampa Almirón": 1557,
+      "Pampa del Indio": 18239,
+      "Pampa del Infierno": 12061,
+      "Presidencia Roca": 5108,
+      "Presidencia de la Plaza": 13938,
+      "Puerto Bermejo": 2197,
+      "Puerto Eva Perón": 558,
+      "Puerto Tirol": 12164,
+      "Puerto Vilelas": 11101,
+      "Quitilipi": 32430,
+      "Resistencia": 298611,
+      "Saenz Peña": 101086,
+      "Samuhú": 1444,
+      "San Bernardo": 12836,
+      "Santa Sylvina": 9239,
+      "Taco Pozo": 11215,
+      "Tres Isletas": 26354,
+      "Villa Berthet": 14601,
+      "Villa Río Bermejito": 8464,
+      "Villa Ángela": 49370
+    }
+  },
+  {
+    "id": "nbi",
+    "label": "% hogares con NBI",
+    "unidad": "%",
+    "formato": "porcentaje",
+    "tipo": "valor",
+    "valores": {
+      "__provincia__": 11.22,
+      "Avia Terai": 23.71,
+      "Barranqueras": 8.56,
+      "Basail": 8.44,
+      "Campo Largo": 27.53,
+      "Capitán Solari": 8.88,
+      "Castelli": 18.65,
+      "Charadai": 11.48,
+      "Charata": 8.13,
+      "Chorotis": 9.24,
+      "Ciervo Petiso": 9.22,
+      "Colonia Aborigen": 22.95,
+      "Colonia Benítez": 9.15,
+      "Colonia Elisa": 9.76,
+      "Colonia Popular": 8.74,
+      "Colonia Unidas": 9.74,
+      "Concepción del Bermejo": 16.1,
+      "Corzuela": 19.23,
+      "Cote Lai": 12.7,
+      "Du Graty": 10.25,
+      "El Espinillo": 30.86,
+      "El Sauzalito": 28.28,
+      "Enrique Urién": 6.67,
+      "Fontana": 12.01,
+      "Fuerte Esperanza": 26.25,
+      "Gancedo": 19.29,
+      "General Capdevila": 14.71,
+      "General Pinedo": 17.65,
+      "General San Martín": 9.22,
+      "General Vedia": 6.75,
+      "Hermoso Campo": 9.53,
+      "Isla del Cerrito": 12.5,
+      "La Clotilde": 23.2,
+      "La Eduvigis": 5.14,
+      "La Escondida": 8.29,
+      "La Leonesa": 9.12,
+      "La Tigra": 30.4,
+      "La Verde": 6.95,
+      "Laguna Blanca": 6.76,
+      "Laguna Limpia": 7.72,
+      "Lapachito": 8.05,
+      "Las Breñas": 9.12,
+      "Las Garcitas": 7.56,
+      "Las Palmas": 7.01,
+      "Los Frentones": 24.36,
+      "Machagai": 18.65,
+      "Makallé": 9.12,
+      "Margarita Belén": 9.22,
+      "Miraflores": 22.29,
+      "Misión Nueva Pompeya": 25.05,
+      "Napenay": 29.09,
+      "Pampa Almirón": 6.93,
+      "Pampa del Indio": 18.2,
+      "Pampa del Infierno": 13.35,
+      "Presidencia Roca": 12.88,
+      "Presidencia de la Plaza": 13.27,
+      "Puerto Bermejo": 6.3,
+      "Puerto Eva Perón": 11.24,
+      "Puerto Tirol": 9.74,
+      "Puerto Vilelas": 12.78,
+      "Quitilipi": 14.67,
+      "Resistencia": 5.89,
+      "Saenz Peña": 12.67,
+      "Samuhú": 9.92,
+      "San Bernardo": 14.68,
+      "Santa Sylvina": 9.0,
+      "Taco Pozo": 12.09,
+      "Tres Isletas": 19.53,
+      "Villa Berthet": 12.95,
+      "Villa Río Bermejito": 26.25,
+      "Villa Ángela": 8.36
+    }
+  },
+  {
+    "id": "hacinamiento",
+    "label": "% hogares con hacinamiento crítico",
+    "unidad": "%",
+    "formato": "porcentaje",
+    "tipo": "valor",
+    "valores": {
+      "__provincia__": 3.52,
+      "Avia Terai": 3.78,
+      "Barranqueras": 3.96,
+      "Basail": 3.04,
+      "Campo Largo": 4.46,
+      "Capitán Solari": 4.1,
+      "Castelli": 2.83,
+      "Charadai": 3.78,
+      "Charata": 3.19,
+      "Chorotis": 1.26,
+      "Ciervo Petiso": 3.46,
+      "Colonia Aborigen": 7.65,
+      "Colonia Benítez": 3.83,
+      "Colonia Elisa": 3.01,
+      "Colonia Popular": 0.49,
+      "Colonia Unidas": 3.16,
+      "Concepción del Bermejo": 2.87,
+      "Corzuela": 3.61,
+      "Cote Lai": 5.11,
+      "Du Graty": 3.22,
+      "El Espinillo": 7.06,
+      "El Sauzalito": 10.74,
+      "Enrique Urién": 1.11,
+      "Fontana": 5.12,
+      "Fuerte Esperanza": 6.47,
+      "Gancedo": 3.82,
+      "General Capdevila": 2.21,
+      "General Pinedo": 2.82,
+      "General San Martín": 3.97,
+      "General Vedia": 3.03,
+      "Hermoso Campo": 2.85,
+      "Isla del Cerrito": 3.91,
+      "La Clotilde": 3.41,
+      "La Eduvigis": 1.81,
+      "La Escondida": 3.13,
+      "La Leonesa": 4.14,
+      "La Tigra": 5.44,
+      "La Verde": 2.72,
+      "Laguna Blanca": 1.47,
+      "Laguna Limpia": 2.74,
+      "Lapachito": 3.39,
+      "Las Breñas": 3.2,
+      "Las Garcitas": 2.86,
+      "Las Palmas": 2.66,
+      "Los Frentones": 4.22,
+      "Machagai": 6.96,
+      "Makallé": 3.61,
+      "Margarita Belén": 4.03,
+      "Miraflores": 3.97,
+      "Misión Nueva Pompeya": 8.13,
+      "Napenay": 2.74,
+      "Pampa Almirón": 2.84,
+      "Pampa del Indio": 9.73,
+      "Pampa del Infierno": 4.29,
+      "Presidencia Roca": 3.37,
+      "Presidencia de la Plaza": 4.98,
+      "Puerto Bermejo": 1.84,
+      "Puerto Eva Perón": 3.55,
+      "Puerto Tirol": 3.87,
+      "Puerto Vilelas": 5.58,
+      "Quitilipi": 4.64,
+      "Resistencia": 2.22,
+      "Saenz Peña": 3.15,
+      "Samuhú": 1.59,
+      "San Bernardo": 4.13,
+      "Santa Sylvina": 2.65,
+      "Taco Pozo": 4.21,
+      "Tres Isletas": 4.19,
+      "Villa Berthet": 3.44,
+      "Villa Río Bermejito": 5.93,
+      "Villa Ángela": 3.15
+    }
+  },
+  {
+    "id": "sin_cobertura",
+    "label": "% personas sin cobertura de salud",
+    "unidad": "%",
+    "formato": "porcentaje",
+    "tipo": "valor",
+    "valores": {
+      "__provincia__": 52.22,
+      "Avia Terai": 68.65,
+      "Barranqueras": 43.2,
+      "Basail": 45.93,
+      "Campo Largo": 70.93,
+      "Capitán Solari": 52.35,
+      "Castelli": 61.64,
+      "Charadai": 48.75,
+      "Charata": 52.9,
+      "Chorotis": 65.03,
+      "Ciervo Petiso": 67.25,
+      "Colonia Aborigen": 73.76,
+      "Colonia Benítez": 44.45,
+      "Colonia Elisa": 59.23,
+      "Colonia Popular": 38.87,
+      "Colonia Unidas": 54.99,
+      "Concepción del Bermejo": 60.2,
+      "Corzuela": 68.77,
+      "Cote Lai": 43.45,
+      "Du Graty": 64.46,
+      "El Espinillo": 81.65,
+      "El Sauzalito": 75.82,
+      "Enrique Urién": 59.28,
+      "Fontana": 51.29,
+      "Fuerte Esperanza": 72.04,
+      "Gancedo": 59.86,
+      "General Capdevila": 71.56,
+      "General Pinedo": 59.8,
+      "General San Martín": 54.68,
+      "General Vedia": 47.52,
+      "Hermoso Campo": 61.77,
+      "Isla del Cerrito": 55.93,
+      "La Clotilde": 70.67,
+      "La Eduvigis": 56.08,
+      "La Escondida": 40.9,
+      "La Leonesa": 53.07,
+      "La Tigra": 70.85,
+      "La Verde": 38.93,
+      "Laguna Blanca": 51.58,
+      "Laguna Limpia": 54.71,
+      "Lapachito": 58.86,
+      "Las Breñas": 61.77,
+      "Las Garcitas": 61.1,
+      "Las Palmas": 45.47,
+      "Los Frentones": 68.8,
+      "Machagai": 69.52,
+      "Makallé": 50.88,
+      "Margarita Belén": 47.87,
+      "Miraflores": 75.26,
+      "Misión Nueva Pompeya": 73.9,
+      "Napenay": 65.12,
+      "Pampa Almirón": 54.21,
+      "Pampa del Indio": 72.64,
+      "Pampa del Infierno": 62.49,
+      "Presidencia Roca": 60.1,
+      "Presidencia de la Plaza": 62.16,
+      "Puerto Bermejo": 43.83,
+      "Puerto Eva Perón": 50.18,
+      "Puerto Tirol": 40.13,
+      "Puerto Vilelas": 51.17,
+      "Quitilipi": 63.8,
+      "Resistencia": 35.87,
+      "Saenz Peña": 52.25,
+      "Samuhú": 35.6,
+      "San Bernardo": 69.95,
+      "Santa Sylvina": 53.58,
+      "Taco Pozo": 70.28,
+      "Tres Isletas": 66.27,
+      "Villa Berthet": 67.87,
+      "Villa Río Bermejito": 75.28,
+      "Villa Ángela": 57.08
+    }
+  },
+  {
+    "id": "sin_privacion",
+    "label": "% hogares sin privación material",
+    "unidad": "%",
+    "formato": "porcentaje",
+    "tipo": "valor",
+    "valores": {
+      "__provincia__": 47.46,
+      "Avia Terai": 21.03,
+      "Barranqueras": 49.19,
+      "Basail": 41.67,
+      "Campo Largo": 30.27,
+      "Capitán Solari": 35.42,
+      "Castelli": 43.84,
+      "Charadai": 30.14,
+      "Charata": 51.97,
+      "Chorotis": 20.8,
+      "Ciervo Petiso": 38.71,
+      "Colonia Aborigen": 8.2,
+      "Colonia Benítez": 50.52,
+      "Colonia Elisa": 38.76,
+      "Colonia Popular": 54.37,
+      "Colonia Unidas": 39.03,
+      "Concepción del Bermejo": 31.14,
+      "Corzuela": 30.46,
+      "Cote Lai": 36.51,
+      "Du Graty": 40.47,
+      "El Espinillo": 6.88,
+      "El Sauzalito": 16.59,
+      "Enrique Urién": 21.85,
+      "Fontana": 42.08,
+      "Fuerte Esperanza": 21.96,
+      "Gancedo": 43.9,
+      "General Capdevila": 35.29,
+      "General Pinedo": 41.06,
+      "General San Martín": 45.92,
+      "General Vedia": 53.42,
+      "Hermoso Campo": 42.87,
+      "Isla del Cerrito": 52.65,
+      "La Clotilde": 41.47,
+      "La Eduvigis": 39.43,
+      "La Escondida": 50.91,
+      "La Leonesa": 46.3,
+      "La Tigra": 33.46,
+      "La Verde": 57.91,
+      "Laguna Blanca": 50.88,
+      "Laguna Limpia": 38.42,
+      "Lapachito": 36.86,
+      "Las Breñas": 41.47,
+      "Las Garcitas": 36.3,
+      "Las Palmas": 46.05,
+      "Los Frentones": 23.82,
+      "Machagai": 31.89,
+      "Makallé": 48.82,
+      "Margarita Belén": 52.21,
+      "Miraflores": 24.5,
+      "Misión Nueva Pompeya": 23.17,
+      "Napenay": 21.25,
+      "Pampa Almirón": 39.08,
+      "Pampa del Indio": 26.94,
+      "Pampa del Infierno": 35.79,
+      "Presidencia Roca": 38.99,
+      "Presidencia de la Plaza": 38.32,
+      "Puerto Bermejo": 43.44,
+      "Puerto Eva Perón": 40.24,
+      "Puerto Tirol": 49.51,
+      "Puerto Vilelas": 38.8,
+      "Quitilipi": 37.39,
+      "Resistencia": 63.17,
+      "Saenz Peña": 47.88,
+      "Samuhú": 36.51,
+      "San Bernardo": 38.83,
+      "Santa Sylvina": 43.38,
+      "Taco Pozo": 32.45,
+      "Tres Isletas": 31.22,
+      "Villa Berthet": 31.5,
+      "Villa Río Bermejito": 25.79,
+      "Villa Ángela": 50.09
+    }
+  },
+  {
+    "id": "clima_bajo",
+    "label": "% hogares con clima educativo bajo",
+    "unidad": "%",
+    "formato": "porcentaje",
+    "tipo": "valor_con_desglose",
+    "cats_desglose": [
+      "Muy bajo",
+      "Bajo",
+      "Medio",
+      "Alto",
+      "Muy alto"
+    ],
+    "label_desglose": "Clima educativo del hogar",
+    "valores": {
+      "__provincia__": 52.33,
+      "Avia Terai": 75.8,
+      "Barranqueras": 44.68,
+      "Basail": 71.03,
+      "Campo Largo": 73.3,
+      "Capitán Solari": 60.48,
+      "Castelli": 59.37,
+      "Charadai": 70.11,
+      "Charata": 57.45,
+      "Chorotis": 79.41,
+      "Ciervo Petiso": 68.2,
+      "Colonia Aborigen": 60.93,
+      "Colonia Benítez": 45.6,
+      "Colonia Elisa": 61.81,
+      "Colonia Popular": 62.62,
+      "Colonia Unidas": 56.45,
+      "Concepción del Bermejo": 67.75,
+      "Corzuela": 72.18,
+      "Cote Lai": 69.84,
+      "Du Graty": 69.35,
+      "El Espinillo": 71.19,
+      "El Sauzalito": 67.35,
+      "Enrique Urién": 84.07,
+      "Fontana": 53.15,
+      "Fuerte Esperanza": 65.89,
+      "Gancedo": 71.36,
+      "General Capdevila": 75.74,
+      "General Pinedo": 63.7,
+      "General San Martín": 58.98,
+      "General Vedia": 58.35,
+      "Hermoso Campo": 66.36,
+      "Isla del Cerrito": 52.27,
+      "La Clotilde": 70.66,
+      "La Eduvigis": 69.79,
+      "La Escondida": 49.72,
+      "La Leonesa": 55.04,
+      "La Tigra": 73.99,
+      "La Verde": 50.25,
+      "Laguna Blanca": 65.59,
+      "Laguna Limpia": 64.15,
+      "Lapachito": 62.71,
+      "Las Breñas": 62.97,
+      "Las Garcitas": 61.63,
+      "Las Palmas": 54.03,
+      "Los Frentones": 74.3,
+      "Machagai": 67.81,
+      "Makallé": 58.55,
+      "Margarita Belén": 53.76,
+      "Miraflores": 69.92,
+      "Misión Nueva Pompeya": 65.13,
+      "Napenay": 78.84,
+      "Pampa Almirón": 68.38,
+      "Pampa del Indio": 71.0,
+      "Pampa del Infierno": 63.87,
+      "Presidencia Roca": 70.28,
+      "Presidencia de la Plaza": 62.81,
+      "Puerto Bermejo": 59.84,
+      "Puerto Eva Perón": 65.68,
+      "Puerto Tirol": 49.9,
+      "Puerto Vilelas": 55.84,
+      "Quitilipi": 59.49,
+      "Resistencia": 33.41,
+      "Saenz Peña": 50.38,
+      "Samuhú": 69.25,
+      "San Bernardo": 71.27,
+      "Santa Sylvina": 61.07,
+      "Taco Pozo": 64.18,
+      "Tres Isletas": 70.92,
+      "Villa Berthet": 68.76,
+      "Villa Río Bermejito": 74.09,
+      "Villa Ángela": 57.62
+    },
+    "desglose": {
+      "__provincia__": {
+        "Muy bajo": 19.46,
+        "Bajo": 32.87,
+        "Medio": 28.44,
+        "Alto": 11.9,
+        "Muy alto": 6.08
+      },
+      "Avia Terai": {
+        "Muy bajo": 39.38,
+        "Bajo": 36.43,
+        "Medio": 15.57,
+        "Alto": 5.37,
+        "Muy alto": 1.45
+      },
+      "Barranqueras": {
+        "Muy bajo": 10.09,
+        "Bajo": 34.6,
+        "Medio": 39.48,
+        "Alto": 11.14,
+        "Muy alto": 3.83
+      },
+      "Basail": {
+        "Muy bajo": 29.05,
+        "Bajo": 41.98,
+        "Medio": 19.47,
+        "Alto": 6.46,
+        "Muy alto": 1.14
+      },
+      "Campo Largo": {
+        "Muy bajo": 36.47,
+        "Bajo": 36.83,
+        "Medio": 17.5,
+        "Alto": 5.9,
+        "Muy alto": 1.48
+      },
+      "Capitán Solari": {
+        "Muy bajo": 22.32,
+        "Bajo": 38.15,
+        "Medio": 24.94,
+        "Alto": 12.07,
+        "Muy alto": 1.82
+      },
+      "Castelli": {
+        "Muy bajo": 27.96,
+        "Bajo": 31.41,
+        "Medio": 22.09,
+        "Alto": 12.91,
+        "Muy alto": 4.23
+      },
+      "Charadai": {
+        "Muy bajo": 30.77,
+        "Bajo": 39.34,
+        "Medio": 20.43,
+        "Alto": 6.68,
+        "Muy alto": 1.01
+      },
+      "Charata": {
+        "Muy bajo": 20.29,
+        "Bajo": 37.15,
+        "Medio": 24.6,
+        "Alto": 10.63,
+        "Muy alto": 5.77
+      },
+      "Chorotis": {
+        "Muy bajo": 36.13,
+        "Bajo": 43.28,
+        "Medio": 14.08,
+        "Alto": 4.41,
+        "Muy alto": 0.63
+      },
+      "Ciervo Petiso": {
+        "Muy bajo": 30.41,
+        "Bajo": 37.79,
+        "Medio": 22.12,
+        "Alto": 6.45,
+        "Muy alto": 2.3
+      },
+      "Colonia Aborigen": {
+        "Muy bajo": 21.04,
+        "Bajo": 39.89,
+        "Medio": 28.42,
+        "Alto": 8.2,
+        "Muy alto": 1.91
+      },
+      "Colonia Benítez": {
+        "Muy bajo": 15.86,
+        "Bajo": 29.74,
+        "Medio": 32.82,
+        "Alto": 12.73,
+        "Muy alto": 7.51
+      },
+      "Colonia Elisa": {
+        "Muy bajo": 23.66,
+        "Bajo": 38.14,
+        "Medio": 24.55,
+        "Alto": 10.53,
+        "Muy alto": 1.97
+      },
+      "Colonia Popular": {
+        "Muy bajo": 16.99,
+        "Bajo": 45.63,
+        "Medio": 23.79,
+        "Alto": 4.85,
+        "Muy alto": 7.77
+      },
+      "Colonia Unidas": {
+        "Muy bajo": 22.29,
+        "Bajo": 34.16,
+        "Medio": 28.81,
+        "Alto": 12.41,
+        "Muy alto": 1.85
+      },
+      "Concepción del Bermejo": {
+        "Muy bajo": 29.38,
+        "Bajo": 38.36,
+        "Medio": 21.36,
+        "Alto": 8.02,
+        "Muy alto": 1.81
+      },
+      "Corzuela": {
+        "Muy bajo": 34.17,
+        "Bajo": 38.01,
+        "Medio": 17.05,
+        "Alto": 6.99,
+        "Muy alto": 2.01
+      },
+      "Cote Lai": {
+        "Muy bajo": 31.39,
+        "Bajo": 38.45,
+        "Medio": 22.4,
+        "Alto": 6.17,
+        "Muy alto": 1.23
+      },
+      "Du Graty": {
+        "Muy bajo": 31.82,
+        "Bajo": 37.53,
+        "Medio": 20.65,
+        "Alto": 6.57,
+        "Muy alto": 2.18
+      },
+      "El Espinillo": {
+        "Muy bajo": 44.24,
+        "Bajo": 26.95,
+        "Medio": 15.99,
+        "Alto": 8.18,
+        "Muy alto": 1.3
+      },
+      "El Sauzalito": {
+        "Muy bajo": 34.65,
+        "Bajo": 32.7,
+        "Medio": 19.97,
+        "Alto": 8.92,
+        "Muy alto": 2.04
+      },
+      "Enrique Urién": {
+        "Muy bajo": 39.63,
+        "Bajo": 44.44,
+        "Medio": 12.59,
+        "Alto": 2.22,
+        "Muy alto": 0.0
+      },
+      "Fontana": {
+        "Muy bajo": 14.44,
+        "Bajo": 38.71,
+        "Medio": 35.31,
+        "Alto": 7.86,
+        "Muy alto": 2.75
+      },
+      "Fuerte Esperanza": {
+        "Muy bajo": 32.22,
+        "Bajo": 33.67,
+        "Medio": 21.02,
+        "Alto": 10.33,
+        "Muy alto": 1.67
+      },
+      "Gancedo": {
+        "Muy bajo": 31.6,
+        "Bajo": 39.76,
+        "Medio": 18.16,
+        "Alto": 7.31,
+        "Muy alto": 1.93
+      },
+      "General Capdevila": {
+        "Muy bajo": 31.62,
+        "Bajo": 44.12,
+        "Medio": 16.91,
+        "Alto": 5.15,
+        "Muy alto": 1.47
+      },
+      "General Pinedo": {
+        "Muy bajo": 26.75,
+        "Bajo": 36.95,
+        "Medio": 22.3,
+        "Alto": 9.31,
+        "Muy alto": 3.44
+      },
+      "General San Martín": {
+        "Muy bajo": 23.62,
+        "Bajo": 35.36,
+        "Medio": 25.5,
+        "Alto": 10.33,
+        "Muy alto": 3.99
+      },
+      "General Vedia": {
+        "Muy bajo": 20.78,
+        "Bajo": 37.58,
+        "Medio": 29.35,
+        "Alto": 9.44,
+        "Muy alto": 1.73
+      },
+      "Hermoso Campo": {
+        "Muy bajo": 29.27,
+        "Bajo": 37.09,
+        "Medio": 21.01,
+        "Alto": 9.33,
+        "Muy alto": 2.55
+      },
+      "Isla del Cerrito": {
+        "Muy bajo": 16.92,
+        "Bajo": 35.35,
+        "Medio": 32.83,
+        "Alto": 11.62,
+        "Muy alto": 2.15
+      },
+      "La Clotilde": {
+        "Muy bajo": 32.07,
+        "Bajo": 38.59,
+        "Medio": 18.35,
+        "Alto": 7.88,
+        "Muy alto": 1.9
+      },
+      "La Eduvigis": {
+        "Muy bajo": 26.74,
+        "Bajo": 43.05,
+        "Medio": 21.6,
+        "Alto": 6.34,
+        "Muy alto": 0.76
+      },
+      "La Escondida": {
+        "Muy bajo": 14.07,
+        "Bajo": 35.65,
+        "Medio": 31.69,
+        "Alto": 14.35,
+        "Muy alto": 2.79
+      },
+      "La Leonesa": {
+        "Muy bajo": 17.89,
+        "Bajo": 37.15,
+        "Medio": 30.71,
+        "Alto": 10.06,
+        "Muy alto": 3.13
+      },
+      "La Tigra": {
+        "Muy bajo": 33.61,
+        "Bajo": 40.39,
+        "Medio": 16.99,
+        "Alto": 6.56,
+        "Muy alto": 1.34
+      },
+      "La Verde": {
+        "Muy bajo": 17.42,
+        "Bajo": 32.83,
+        "Medio": 32.63,
+        "Alto": 14.2,
+        "Muy alto": 2.01
+      },
+      "Laguna Blanca": {
+        "Muy bajo": 23.82,
+        "Bajo": 41.76,
+        "Medio": 24.41,
+        "Alto": 6.47,
+        "Muy alto": 1.18
+      },
+      "Laguna Limpia": {
+        "Muy bajo": 25.21,
+        "Bajo": 38.94,
+        "Medio": 25.56,
+        "Alto": 8.23,
+        "Muy alto": 1.2
+      },
+      "Lapachito": {
+        "Muy bajo": 21.61,
+        "Bajo": 41.1,
+        "Medio": 26.06,
+        "Alto": 8.9,
+        "Muy alto": 1.06
+      },
+      "Las Breñas": {
+        "Muy bajo": 26.88,
+        "Bajo": 36.09,
+        "Medio": 21.18,
+        "Alto": 10.88,
+        "Muy alto": 3.6
+      },
+      "Las Garcitas": {
+        "Muy bajo": 24.79,
+        "Bajo": 36.84,
+        "Medio": 23.31,
+        "Alto": 11.7,
+        "Muy alto": 2.12
+      },
+      "Las Palmas": {
+        "Muy bajo": 17.64,
+        "Bajo": 36.39,
+        "Medio": 31.7,
+        "Alto": 11.23,
+        "Muy alto": 2.36
+      },
+      "Los Frentones": {
+        "Muy bajo": 36.06,
+        "Bajo": 38.24,
+        "Medio": 17.05,
+        "Alto": 6.27,
+        "Muy alto": 0.96
+      },
+      "Machagai": {
+        "Muy bajo": 30.07,
+        "Bajo": 37.73,
+        "Medio": 20.38,
+        "Alto": 7.93,
+        "Muy alto": 2.39
+      },
+      "Makallé": {
+        "Muy bajo": 19.4,
+        "Bajo": 39.15,
+        "Medio": 27.37,
+        "Alto": 10.78,
+        "Muy alto": 2.51
+      },
+      "Margarita Belén": {
+        "Muy bajo": 18.58,
+        "Bajo": 35.18,
+        "Medio": 30.45,
+        "Alto": 11.02,
+        "Muy alto": 3.89
+      },
+      "Miraflores": {
+        "Muy bajo": 35.86,
+        "Bajo": 34.06,
+        "Medio": 17.91,
+        "Alto": 9.1,
+        "Muy alto": 1.71
+      },
+      "Misión Nueva Pompeya": {
+        "Muy bajo": 32.81,
+        "Bajo": 32.32,
+        "Medio": 19.16,
+        "Alto": 11.4,
+        "Muy alto": 3.09
+      },
+      "Napenay": {
+        "Muy bajo": 43.19,
+        "Bajo": 35.65,
+        "Medio": 14.89,
+        "Alto": 3.53,
+        "Muy alto": 0.78
+      },
+      "Pampa Almirón": {
+        "Muy bajo": 26.82,
+        "Bajo": 41.56,
+        "Medio": 22.56,
+        "Alto": 6.93,
+        "Muy alto": 1.42
+      },
+      "Pampa del Indio": {
+        "Muy bajo": 38.32,
+        "Bajo": 32.68,
+        "Medio": 17.71,
+        "Alto": 8.06,
+        "Muy alto": 1.65
+      },
+      "Pampa del Infierno": {
+        "Muy bajo": 27.25,
+        "Bajo": 36.62,
+        "Medio": 21.66,
+        "Alto": 9.27,
+        "Muy alto": 3.77
+      },
+      "Presidencia Roca": {
+        "Muy bajo": 36.16,
+        "Bajo": 34.12,
+        "Medio": 20.1,
+        "Alto": 6.92,
+        "Muy alto": 1.62
+      },
+      "Presidencia de la Plaza": {
+        "Muy bajo": 25.41,
+        "Bajo": 37.4,
+        "Medio": 24.82,
+        "Alto": 8.72,
+        "Muy alto": 2.2
+      },
+      "Puerto Bermejo": {
+        "Muy bajo": 20.47,
+        "Bajo": 39.37,
+        "Medio": 30.97,
+        "Alto": 6.17,
+        "Muy alto": 1.84
+      },
+      "Puerto Eva Perón": {
+        "Muy bajo": 19.53,
+        "Bajo": 46.15,
+        "Medio": 26.63,
+        "Alto": 5.92,
+        "Muy alto": 1.78
+      },
+      "Puerto Tirol": {
+        "Muy bajo": 13.04,
+        "Bajo": 36.86,
+        "Medio": 35.19,
+        "Alto": 10.05,
+        "Muy alto": 3.82
+      },
+      "Puerto Vilelas": {
+        "Muy bajo": 16.32,
+        "Bajo": 39.52,
+        "Medio": 35.2,
+        "Alto": 6.07,
+        "Muy alto": 1.78
+      },
+      "Quitilipi": {
+        "Muy bajo": 23.81,
+        "Bajo": 35.68,
+        "Medio": 23.63,
+        "Alto": 12.28,
+        "Muy alto": 2.97
+      },
+      "Resistencia": {
+        "Muy bajo": 8.06,
+        "Bajo": 25.36,
+        "Medio": 36.08,
+        "Alto": 16.85,
+        "Muy alto": 12.47
+      },
+      "Saenz Peña": {
+        "Muy bajo": 17.13,
+        "Bajo": 33.25,
+        "Medio": 28.85,
+        "Alto": 12.43,
+        "Muy alto": 7.12
+      },
+      "Samuhú": {
+        "Muy bajo": 25.79,
+        "Bajo": 43.45,
+        "Medio": 23.81,
+        "Alto": 4.37,
+        "Muy alto": 0.4
+      },
+      "San Bernardo": {
+        "Muy bajo": 32.54,
+        "Bajo": 38.73,
+        "Medio": 16.28,
+        "Alto": 8.59,
+        "Muy alto": 2.86
+      },
+      "Santa Sylvina": {
+        "Muy bajo": 26.13,
+        "Bajo": 34.94,
+        "Medio": 23.63,
+        "Alto": 11.37,
+        "Muy alto": 2.59
+      },
+      "Taco Pozo": {
+        "Muy bajo": 26.0,
+        "Bajo": 38.18,
+        "Medio": 21.88,
+        "Alto": 10.42,
+        "Muy alto": 1.61
+      },
+      "Tres Isletas": {
+        "Muy bajo": 32.97,
+        "Bajo": 37.95,
+        "Medio": 17.67,
+        "Alto": 7.88,
+        "Muy alto": 2.31
+      },
+      "Villa Berthet": {
+        "Muy bajo": 32.92,
+        "Bajo": 35.85,
+        "Medio": 18.75,
+        "Alto": 8.51,
+        "Muy alto": 2.03
+      },
+      "Villa Río Bermejito": {
+        "Muy bajo": 39.8,
+        "Bajo": 34.29,
+        "Medio": 14.92,
+        "Alto": 7.36,
+        "Muy alto": 1.66
+      },
+      "Villa Ángela": {
+        "Muy bajo": 23.03,
+        "Bajo": 34.59,
+        "Medio": 26.14,
+        "Alto": 10.49,
+        "Muy alto": 4.55
+      }
+    }
+  },
+  {
+    "id": "clima_alto",
+    "label": "% hogares con clima educativo alto",
+    "unidad": "%",
+    "formato": "porcentaje",
+    "tipo": "valor_con_desglose",
+    "cats_desglose": [
+      "Muy bajo",
+      "Bajo",
+      "Medio",
+      "Alto",
+      "Muy alto"
+    ],
+    "label_desglose": "Clima educativo del hogar",
+    "valores": {
+      "__provincia__": 17.98,
+      "Avia Terai": 6.82,
+      "Barranqueras": 14.97,
+      "Basail": 7.6,
+      "Campo Largo": 7.38,
+      "Capitán Solari": 13.9,
+      "Castelli": 17.14,
+      "Charadai": 7.69,
+      "Charata": 16.4,
+      "Chorotis": 5.04,
+      "Ciervo Petiso": 8.76,
+      "Colonia Aborigen": 10.11,
+      "Colonia Benítez": 20.24,
+      "Colonia Elisa": 12.51,
+      "Colonia Popular": 12.62,
+      "Colonia Unidas": 14.27,
+      "Concepción del Bermejo": 9.83,
+      "Corzuela": 8.99,
+      "Cote Lai": 7.41,
+      "Du Graty": 8.75,
+      "El Espinillo": 9.48,
+      "El Sauzalito": 10.96,
+      "Enrique Urién": 2.22,
+      "Fontana": 10.61,
+      "Fuerte Esperanza": 12.0,
+      "Gancedo": 9.24,
+      "General Capdevila": 6.62,
+      "General Pinedo": 12.75,
+      "General San Martín": 14.32,
+      "General Vedia": 11.17,
+      "Hermoso Campo": 11.88,
+      "Isla del Cerrito": 13.76,
+      "La Clotilde": 9.78,
+      "La Eduvigis": 7.1,
+      "La Escondida": 17.13,
+      "La Leonesa": 13.19,
+      "La Tigra": 7.9,
+      "La Verde": 16.21,
+      "Laguna Blanca": 7.65,
+      "Laguna Limpia": 9.43,
+      "Lapachito": 9.96,
+      "Las Breñas": 14.48,
+      "Las Garcitas": 13.83,
+      "Las Palmas": 13.59,
+      "Los Frentones": 7.23,
+      "Machagai": 10.32,
+      "Makallé": 13.28,
+      "Margarita Belén": 14.91,
+      "Miraflores": 10.8,
+      "Misión Nueva Pompeya": 14.49,
+      "Napenay": 4.31,
+      "Pampa Almirón": 8.35,
+      "Pampa del Indio": 9.71,
+      "Pampa del Infierno": 13.04,
+      "Presidencia Roca": 8.54,
+      "Presidencia de la Plaza": 10.92,
+      "Puerto Bermejo": 8.01,
+      "Puerto Eva Perón": 7.69,
+      "Puerto Tirol": 13.87,
+      "Puerto Vilelas": 7.86,
+      "Quitilipi": 15.25,
+      "Resistencia": 29.32,
+      "Saenz Peña": 19.55,
+      "Samuhú": 4.76,
+      "San Bernardo": 11.45,
+      "Santa Sylvina": 13.97,
+      "Taco Pozo": 12.03,
+      "Tres Isletas": 10.19,
+      "Villa Berthet": 10.53,
+      "Villa Río Bermejito": 9.03,
+      "Villa Ángela": 15.04
+    },
+    "desglose": {
+      "__provincia__": {
+        "Muy bajo": 19.46,
+        "Bajo": 32.87,
+        "Medio": 28.44,
+        "Alto": 11.9,
+        "Muy alto": 6.08
+      },
+      "Avia Terai": {
+        "Muy bajo": 39.38,
+        "Bajo": 36.43,
+        "Medio": 15.57,
+        "Alto": 5.37,
+        "Muy alto": 1.45
+      },
+      "Barranqueras": {
+        "Muy bajo": 10.09,
+        "Bajo": 34.6,
+        "Medio": 39.48,
+        "Alto": 11.14,
+        "Muy alto": 3.83
+      },
+      "Basail": {
+        "Muy bajo": 29.05,
+        "Bajo": 41.98,
+        "Medio": 19.47,
+        "Alto": 6.46,
+        "Muy alto": 1.14
+      },
+      "Campo Largo": {
+        "Muy bajo": 36.47,
+        "Bajo": 36.83,
+        "Medio": 17.5,
+        "Alto": 5.9,
+        "Muy alto": 1.48
+      },
+      "Capitán Solari": {
+        "Muy bajo": 22.32,
+        "Bajo": 38.15,
+        "Medio": 24.94,
+        "Alto": 12.07,
+        "Muy alto": 1.82
+      },
+      "Castelli": {
+        "Muy bajo": 27.96,
+        "Bajo": 31.41,
+        "Medio": 22.09,
+        "Alto": 12.91,
+        "Muy alto": 4.23
+      },
+      "Charadai": {
+        "Muy bajo": 30.77,
+        "Bajo": 39.34,
+        "Medio": 20.43,
+        "Alto": 6.68,
+        "Muy alto": 1.01
+      },
+      "Charata": {
+        "Muy bajo": 20.29,
+        "Bajo": 37.15,
+        "Medio": 24.6,
+        "Alto": 10.63,
+        "Muy alto": 5.77
+      },
+      "Chorotis": {
+        "Muy bajo": 36.13,
+        "Bajo": 43.28,
+        "Medio": 14.08,
+        "Alto": 4.41,
+        "Muy alto": 0.63
+      },
+      "Ciervo Petiso": {
+        "Muy bajo": 30.41,
+        "Bajo": 37.79,
+        "Medio": 22.12,
+        "Alto": 6.45,
+        "Muy alto": 2.3
+      },
+      "Colonia Aborigen": {
+        "Muy bajo": 21.04,
+        "Bajo": 39.89,
+        "Medio": 28.42,
+        "Alto": 8.2,
+        "Muy alto": 1.91
+      },
+      "Colonia Benítez": {
+        "Muy bajo": 15.86,
+        "Bajo": 29.74,
+        "Medio": 32.82,
+        "Alto": 12.73,
+        "Muy alto": 7.51
+      },
+      "Colonia Elisa": {
+        "Muy bajo": 23.66,
+        "Bajo": 38.14,
+        "Medio": 24.55,
+        "Alto": 10.53,
+        "Muy alto": 1.97
+      },
+      "Colonia Popular": {
+        "Muy bajo": 16.99,
+        "Bajo": 45.63,
+        "Medio": 23.79,
+        "Alto": 4.85,
+        "Muy alto": 7.77
+      },
+      "Colonia Unidas": {
+        "Muy bajo": 22.29,
+        "Bajo": 34.16,
+        "Medio": 28.81,
+        "Alto": 12.41,
+        "Muy alto": 1.85
+      },
+      "Concepción del Bermejo": {
+        "Muy bajo": 29.38,
+        "Bajo": 38.36,
+        "Medio": 21.36,
+        "Alto": 8.02,
+        "Muy alto": 1.81
+      },
+      "Corzuela": {
+        "Muy bajo": 34.17,
+        "Bajo": 38.01,
+        "Medio": 17.05,
+        "Alto": 6.99,
+        "Muy alto": 2.01
+      },
+      "Cote Lai": {
+        "Muy bajo": 31.39,
+        "Bajo": 38.45,
+        "Medio": 22.4,
+        "Alto": 6.17,
+        "Muy alto": 1.23
+      },
+      "Du Graty": {
+        "Muy bajo": 31.82,
+        "Bajo": 37.53,
+        "Medio": 20.65,
+        "Alto": 6.57,
+        "Muy alto": 2.18
+      },
+      "El Espinillo": {
+        "Muy bajo": 44.24,
+        "Bajo": 26.95,
+        "Medio": 15.99,
+        "Alto": 8.18,
+        "Muy alto": 1.3
+      },
+      "El Sauzalito": {
+        "Muy bajo": 34.65,
+        "Bajo": 32.7,
+        "Medio": 19.97,
+        "Alto": 8.92,
+        "Muy alto": 2.04
+      },
+      "Enrique Urién": {
+        "Muy bajo": 39.63,
+        "Bajo": 44.44,
+        "Medio": 12.59,
+        "Alto": 2.22,
+        "Muy alto": 0.0
+      },
+      "Fontana": {
+        "Muy bajo": 14.44,
+        "Bajo": 38.71,
+        "Medio": 35.31,
+        "Alto": 7.86,
+        "Muy alto": 2.75
+      },
+      "Fuerte Esperanza": {
+        "Muy bajo": 32.22,
+        "Bajo": 33.67,
+        "Medio": 21.02,
+        "Alto": 10.33,
+        "Muy alto": 1.67
+      },
+      "Gancedo": {
+        "Muy bajo": 31.6,
+        "Bajo": 39.76,
+        "Medio": 18.16,
+        "Alto": 7.31,
+        "Muy alto": 1.93
+      },
+      "General Capdevila": {
+        "Muy bajo": 31.62,
+        "Bajo": 44.12,
+        "Medio": 16.91,
+        "Alto": 5.15,
+        "Muy alto": 1.47
+      },
+      "General Pinedo": {
+        "Muy bajo": 26.75,
+        "Bajo": 36.95,
+        "Medio": 22.3,
+        "Alto": 9.31,
+        "Muy alto": 3.44
+      },
+      "General San Martín": {
+        "Muy bajo": 23.62,
+        "Bajo": 35.36,
+        "Medio": 25.5,
+        "Alto": 10.33,
+        "Muy alto": 3.99
+      },
+      "General Vedia": {
+        "Muy bajo": 20.78,
+        "Bajo": 37.58,
+        "Medio": 29.35,
+        "Alto": 9.44,
+        "Muy alto": 1.73
+      },
+      "Hermoso Campo": {
+        "Muy bajo": 29.27,
+        "Bajo": 37.09,
+        "Medio": 21.01,
+        "Alto": 9.33,
+        "Muy alto": 2.55
+      },
+      "Isla del Cerrito": {
+        "Muy bajo": 16.92,
+        "Bajo": 35.35,
+        "Medio": 32.83,
+        "Alto": 11.62,
+        "Muy alto": 2.15
+      },
+      "La Clotilde": {
+        "Muy bajo": 32.07,
+        "Bajo": 38.59,
+        "Medio": 18.35,
+        "Alto": 7.88,
+        "Muy alto": 1.9
+      },
+      "La Eduvigis": {
+        "Muy bajo": 26.74,
+        "Bajo": 43.05,
+        "Medio": 21.6,
+        "Alto": 6.34,
+        "Muy alto": 0.76
+      },
+      "La Escondida": {
+        "Muy bajo": 14.07,
+        "Bajo": 35.65,
+        "Medio": 31.69,
+        "Alto": 14.35,
+        "Muy alto": 2.79
+      },
+      "La Leonesa": {
+        "Muy bajo": 17.89,
+        "Bajo": 37.15,
+        "Medio": 30.71,
+        "Alto": 10.06,
+        "Muy alto": 3.13
+      },
+      "La Tigra": {
+        "Muy bajo": 33.61,
+        "Bajo": 40.39,
+        "Medio": 16.99,
+        "Alto": 6.56,
+        "Muy alto": 1.34
+      },
+      "La Verde": {
+        "Muy bajo": 17.42,
+        "Bajo": 32.83,
+        "Medio": 32.63,
+        "Alto": 14.2,
+        "Muy alto": 2.01
+      },
+      "Laguna Blanca": {
+        "Muy bajo": 23.82,
+        "Bajo": 41.76,
+        "Medio": 24.41,
+        "Alto": 6.47,
+        "Muy alto": 1.18
+      },
+      "Laguna Limpia": {
+        "Muy bajo": 25.21,
+        "Bajo": 38.94,
+        "Medio": 25.56,
+        "Alto": 8.23,
+        "Muy alto": 1.2
+      },
+      "Lapachito": {
+        "Muy bajo": 21.61,
+        "Bajo": 41.1,
+        "Medio": 26.06,
+        "Alto": 8.9,
+        "Muy alto": 1.06
+      },
+      "Las Breñas": {
+        "Muy bajo": 26.88,
+        "Bajo": 36.09,
+        "Medio": 21.18,
+        "Alto": 10.88,
+        "Muy alto": 3.6
+      },
+      "Las Garcitas": {
+        "Muy bajo": 24.79,
+        "Bajo": 36.84,
+        "Medio": 23.31,
+        "Alto": 11.7,
+        "Muy alto": 2.12
+      },
+      "Las Palmas": {
+        "Muy bajo": 17.64,
+        "Bajo": 36.39,
+        "Medio": 31.7,
+        "Alto": 11.23,
+        "Muy alto": 2.36
+      },
+      "Los Frentones": {
+        "Muy bajo": 36.06,
+        "Bajo": 38.24,
+        "Medio": 17.05,
+        "Alto": 6.27,
+        "Muy alto": 0.96
+      },
+      "Machagai": {
+        "Muy bajo": 30.07,
+        "Bajo": 37.73,
+        "Medio": 20.38,
+        "Alto": 7.93,
+        "Muy alto": 2.39
+      },
+      "Makallé": {
+        "Muy bajo": 19.4,
+        "Bajo": 39.15,
+        "Medio": 27.37,
+        "Alto": 10.78,
+        "Muy alto": 2.51
+      },
+      "Margarita Belén": {
+        "Muy bajo": 18.58,
+        "Bajo": 35.18,
+        "Medio": 30.45,
+        "Alto": 11.02,
+        "Muy alto": 3.89
+      },
+      "Miraflores": {
+        "Muy bajo": 35.86,
+        "Bajo": 34.06,
+        "Medio": 17.91,
+        "Alto": 9.1,
+        "Muy alto": 1.71
+      },
+      "Misión Nueva Pompeya": {
+        "Muy bajo": 32.81,
+        "Bajo": 32.32,
+        "Medio": 19.16,
+        "Alto": 11.4,
+        "Muy alto": 3.09
+      },
+      "Napenay": {
+        "Muy bajo": 43.19,
+        "Bajo": 35.65,
+        "Medio": 14.89,
+        "Alto": 3.53,
+        "Muy alto": 0.78
+      },
+      "Pampa Almirón": {
+        "Muy bajo": 26.82,
+        "Bajo": 41.56,
+        "Medio": 22.56,
+        "Alto": 6.93,
+        "Muy alto": 1.42
+      },
+      "Pampa del Indio": {
+        "Muy bajo": 38.32,
+        "Bajo": 32.68,
+        "Medio": 17.71,
+        "Alto": 8.06,
+        "Muy alto": 1.65
+      },
+      "Pampa del Infierno": {
+        "Muy bajo": 27.25,
+        "Bajo": 36.62,
+        "Medio": 21.66,
+        "Alto": 9.27,
+        "Muy alto": 3.77
+      },
+      "Presidencia Roca": {
+        "Muy bajo": 36.16,
+        "Bajo": 34.12,
+        "Medio": 20.1,
+        "Alto": 6.92,
+        "Muy alto": 1.62
+      },
+      "Presidencia de la Plaza": {
+        "Muy bajo": 25.41,
+        "Bajo": 37.4,
+        "Medio": 24.82,
+        "Alto": 8.72,
+        "Muy alto": 2.2
+      },
+      "Puerto Bermejo": {
+        "Muy bajo": 20.47,
+        "Bajo": 39.37,
+        "Medio": 30.97,
+        "Alto": 6.17,
+        "Muy alto": 1.84
+      },
+      "Puerto Eva Perón": {
+        "Muy bajo": 19.53,
+        "Bajo": 46.15,
+        "Medio": 26.63,
+        "Alto": 5.92,
+        "Muy alto": 1.78
+      },
+      "Puerto Tirol": {
+        "Muy bajo": 13.04,
+        "Bajo": 36.86,
+        "Medio": 35.19,
+        "Alto": 10.05,
+        "Muy alto": 3.82
+      },
+      "Puerto Vilelas": {
+        "Muy bajo": 16.32,
+        "Bajo": 39.52,
+        "Medio": 35.2,
+        "Alto": 6.07,
+        "Muy alto": 1.78
+      },
+      "Quitilipi": {
+        "Muy bajo": 23.81,
+        "Bajo": 35.68,
+        "Medio": 23.63,
+        "Alto": 12.28,
+        "Muy alto": 2.97
+      },
+      "Resistencia": {
+        "Muy bajo": 8.06,
+        "Bajo": 25.36,
+        "Medio": 36.08,
+        "Alto": 16.85,
+        "Muy alto": 12.47
+      },
+      "Saenz Peña": {
+        "Muy bajo": 17.13,
+        "Bajo": 33.25,
+        "Medio": 28.85,
+        "Alto": 12.43,
+        "Muy alto": 7.12
+      },
+      "Samuhú": {
+        "Muy bajo": 25.79,
+        "Bajo": 43.45,
+        "Medio": 23.81,
+        "Alto": 4.37,
+        "Muy alto": 0.4
+      },
+      "San Bernardo": {
+        "Muy bajo": 32.54,
+        "Bajo": 38.73,
+        "Medio": 16.28,
+        "Alto": 8.59,
+        "Muy alto": 2.86
+      },
+      "Santa Sylvina": {
+        "Muy bajo": 26.13,
+        "Bajo": 34.94,
+        "Medio": 23.63,
+        "Alto": 11.37,
+        "Muy alto": 2.59
+      },
+      "Taco Pozo": {
+        "Muy bajo": 26.0,
+        "Bajo": 38.18,
+        "Medio": 21.88,
+        "Alto": 10.42,
+        "Muy alto": 1.61
+      },
+      "Tres Isletas": {
+        "Muy bajo": 32.97,
+        "Bajo": 37.95,
+        "Medio": 17.67,
+        "Alto": 7.88,
+        "Muy alto": 2.31
+      },
+      "Villa Berthet": {
+        "Muy bajo": 32.92,
+        "Bajo": 35.85,
+        "Medio": 18.75,
+        "Alto": 8.51,
+        "Muy alto": 2.03
+      },
+      "Villa Río Bermejito": {
+        "Muy bajo": 39.8,
+        "Bajo": 34.29,
+        "Medio": 14.92,
+        "Alto": 7.36,
+        "Muy alto": 1.66
+      },
+      "Villa Ángela": {
+        "Muy bajo": 23.03,
+        "Bajo": 34.59,
+        "Medio": 26.14,
+        "Alto": 10.49,
+        "Muy alto": 4.55
+      }
+    }
+  },
+  {
+    "id": "migrantes",
+    "label": "% migrantes (no nativos de Chaco)",
+    "unidad": "%",
+    "formato": "porcentaje",
+    "tipo": "valor",
+    "valores": {
+      "__provincia__": 2.01,
+      "Avia Terai": 1.99,
+      "Barranqueras": 1.79,
+      "Basail": 1.82,
+      "Campo Largo": 1.73,
+      "Capitán Solari": 1.96,
+      "Castelli": 1.71,
+      "Charadai": 1.68,
+      "Charata": 1.87,
+      "Chorotis": 2.82,
+      "Ciervo Petiso": 7.79,
+      "Colonia Aborigen": 0.78,
+      "Colonia Benítez": 2.47,
+      "Colonia Elisa": 1.6,
+      "Colonia Popular": 1.74,
+      "Colonia Unidas": 1.92,
+      "Concepción del Bermejo": 1.75,
+      "Corzuela": 1.12,
+      "Cote Lai": 1.7,
+      "Du Graty": 1.98,
+      "El Espinillo": 1.71,
+      "El Sauzalito": 0.99,
+      "Enrique Urién": 0.85,
+      "Fontana": 1.57,
+      "Fuerte Esperanza": 1.41,
+      "Gancedo": 2.58,
+      "General Capdevila": 0.0,
+      "General Pinedo": 1.46,
+      "General San Martín": 1.87,
+      "General Vedia": 2.18,
+      "Hermoso Campo": 2.4,
+      "Isla del Cerrito": 3.29,
+      "La Clotilde": 1.78,
+      "La Eduvigis": 1.64,
+      "La Escondida": 2.55,
+      "La Leonesa": 2.66,
+      "La Tigra": 0.86,
+      "La Verde": 1.96,
+      "Laguna Blanca": 0.62,
+      "Laguna Limpia": 3.24,
+      "Lapachito": 1.72,
+      "Las Breñas": 2.23,
+      "Las Garcitas": 1.75,
+      "Las Palmas": 2.89,
+      "Los Frentones": 2.55,
+      "Machagai": 1.13,
+      "Makallé": 1.74,
+      "Margarita Belén": 2.23,
+      "Miraflores": 2.03,
+      "Misión Nueva Pompeya": 0.98,
+      "Napenay": 2.19,
+      "Pampa Almirón": 1.78,
+      "Pampa del Indio": 0.81,
+      "Pampa del Infierno": 2.25,
+      "Presidencia Roca": 2.36,
+      "Presidencia de la Plaza": 2.6,
+      "Puerto Bermejo": 3.69,
+      "Puerto Eva Perón": 4.17,
+      "Puerto Tirol": 1.64,
+      "Puerto Vilelas": 1.52,
+      "Quitilipi": 1.44,
+      "Resistencia": 2.41,
+      "Saenz Peña": 2.26,
+      "Samuhú": 1.81,
+      "San Bernardo": 1.28,
+      "Santa Sylvina": 2.19,
+      "Taco Pozo": 2.99,
+      "Tres Isletas": 1.31,
+      "Villa Berthet": 2.14,
+      "Villa Río Bermejito": 1.84,
+      "Villa Ángela": 1.82
+    }
+  },
+  {
+    "id": "informalidad",
+    "label": "% ocupados informales (sin descuento jubilatorio)",
+    "unidad": "%",
+    "formato": "porcentaje",
+    "tipo": "valor",
+    "valores": {
+      "__provincia__": 56.62,
+      "Avia Terai": 71.21,
+      "Barranqueras": 50.95,
+      "Basail": 57.55,
+      "Campo Largo": 74.73,
+      "Capitán Solari": 61.83,
+      "Castelli": 62.37,
+      "Charadai": 51.72,
+      "Charata": 60.44,
+      "Chorotis": 69.87,
+      "Ciervo Petiso": 75.18,
+      "Colonia Aborigen": 72.64,
+      "Colonia Benítez": 53.95,
+      "Colonia Elisa": 67.52,
+      "Colonia Popular": 56.46,
+      "Colonia Unidas": 60.28,
+      "Concepción del Bermejo": 67.77,
+      "Corzuela": 70.89,
+      "Cote Lai": 51.42,
+      "Du Graty": 68.56,
+      "El Espinillo": 59.77,
+      "El Sauzalito": 67.8,
+      "Enrique Urién": 66.29,
+      "Fontana": 55.72,
+      "Fuerte Esperanza": 69.29,
+      "Gancedo": 60.54,
+      "General Capdevila": 60.66,
+      "General Pinedo": 66.24,
+      "General San Martín": 61.09,
+      "General Vedia": 60.24,
+      "Hermoso Campo": 69.23,
+      "Isla del Cerrito": 60.67,
+      "La Clotilde": 65.38,
+      "La Eduvigis": 64.52,
+      "La Escondida": 51.66,
+      "La Leonesa": 62.49,
+      "La Tigra": 73.12,
+      "La Verde": 53.04,
+      "Laguna Blanca": 56.88,
+      "Laguna Limpia": 57.34,
+      "Lapachito": 65.88,
+      "Las Breñas": 68.43,
+      "Las Garcitas": 69.22,
+      "Las Palmas": 62.57,
+      "Los Frentones": 69.76,
+      "Machagai": 72.62,
+      "Makallé": 58.39,
+      "Margarita Belén": 59.86,
+      "Miraflores": 73.68,
+      "Misión Nueva Pompeya": 64.88,
+      "Napenay": 70.26,
+      "Pampa Almirón": 63.38,
+      "Pampa del Indio": 64.78,
+      "Pampa del Infierno": 66.13,
+      "Presidencia Roca": 65.28,
+      "Presidencia de la Plaza": 66.64,
+      "Puerto Bermejo": 57.18,
+      "Puerto Eva Perón": 58.99,
+      "Puerto Tirol": 47.31,
+      "Puerto Vilelas": 58.91,
+      "Quitilipi": 66.24,
+      "Resistencia": 42.62,
+      "Saenz Peña": 57.31,
+      "Samuhú": 46.97,
+      "San Bernardo": 72.18,
+      "Santa Sylvina": 62.07,
+      "Taco Pozo": 75.68,
+      "Tres Isletas": 69.0,
+      "Villa Berthet": 69.06,
+      "Villa Río Bermejito": 69.31,
+      "Villa Ángela": 64.2
+    }
+  },
+  {
+    "id": "sin_internet",
+    "label": "% hogares sin internet ni celular con internet",
+    "unidad": "%",
+    "formato": "porcentaje",
+    "tipo": "valor",
+    "valores": {
+      "__provincia__": 15.74,
+      "Avia Terai": 20.06,
+      "Barranqueras": 10.1,
+      "Basail": 24.26,
+      "Campo Largo": 22.66,
+      "Capitán Solari": 23.12,
+      "Castelli": 20.96,
+      "Charadai": 28.25,
+      "Charata": 13.91,
+      "Chorotis": 15.34,
+      "Ciervo Petiso": 23.5,
+      "Colonia Aborigen": 28.14,
+      "Colonia Benítez": 13.48,
+      "Colonia Elisa": 20.34,
+      "Colonia Popular": 16.5,
+      "Colonia Unidas": 18.11,
+      "Concepción del Bermejo": 17.59,
+      "Corzuela": 20.3,
+      "Cote Lai": 28.92,
+      "Du Graty": 15.04,
+      "El Espinillo": 40.71,
+      "El Sauzalito": 48.72,
+      "Enrique Urién": 32.96,
+      "Fontana": 12.89,
+      "Fuerte Esperanza": 40.22,
+      "Gancedo": 11.82,
+      "General Capdevila": 16.18,
+      "General Pinedo": 16.28,
+      "General San Martín": 17.2,
+      "General Vedia": 18.79,
+      "Hermoso Campo": 16.05,
+      "Isla del Cerrito": 14.65,
+      "La Clotilde": 16.84,
+      "La Eduvigis": 17.52,
+      "La Escondida": 15.32,
+      "La Leonesa": 19.47,
+      "La Tigra": 23.58,
+      "La Verde": 12.19,
+      "Laguna Blanca": 15.59,
+      "Laguna Limpia": 16.12,
+      "Lapachito": 9.75,
+      "Las Breñas": 19.96,
+      "Las Garcitas": 23.06,
+      "Las Palmas": 18.91,
+      "Los Frentones": 19.39,
+      "Machagai": 25.77,
+      "Makallé": 16.99,
+      "Margarita Belén": 17.31,
+      "Miraflores": 32.78,
+      "Misión Nueva Pompeya": 35.11,
+      "Napenay": 26.84,
+      "Pampa Almirón": 28.06,
+      "Pampa del Indio": 43.11,
+      "Pampa del Infierno": 14.99,
+      "Presidencia Roca": 26.05,
+      "Presidencia de la Plaza": 18.62,
+      "Puerto Bermejo": 19.95,
+      "Puerto Eva Perón": 17.16,
+      "Puerto Tirol": 14.23,
+      "Puerto Vilelas": 16.64,
+      "Quitilipi": 22.58,
+      "Resistencia": 7.42,
+      "Saenz Peña": 14.46,
+      "Samuhú": 14.48,
+      "San Bernardo": 20.24,
+      "Santa Sylvina": 12.95,
+      "Taco Pozo": 19.46,
+      "Tres Isletas": 27.57,
+      "Villa Berthet": 25.64,
+      "Villa Río Bermejito": 42.52,
+      "Villa Ángela": 15.16
+    }
+  },
+  {
+    "id": "fecundidad",
+    "label": "Tasa de fecundidad (nacidos/mujeres en edad fértil)",
+    "unidad": "%",
+    "formato": "porcentaje",
+    "tipo": "valor",
+    "valores": {
+      "__provincia__": 8.09,
+      "Avia Terai": 9.52,
+      "Barranqueras": 6.86,
+      "Basail": 8.73,
+      "Campo Largo": 10.44,
+      "Capitán Solari": 10.77,
+      "Castelli": 7.58,
+      "Charadai": 9.11,
+      "Charata": 8.09,
+      "Chorotis": 8.46,
+      "Ciervo Petiso": 6.64,
+      "Colonia Aborigen": 7.89,
+      "Colonia Benítez": 8.28,
+      "Colonia Elisa": 8.8,
+      "Colonia Popular": 8.26,
+      "Colonia Unidas": 8.2,
+      "Concepción del Bermejo": 8.28,
+      "Corzuela": 10.34,
+      "Cote Lai": 3.07,
+      "Du Graty": 9.56,
+      "El Espinillo": 9.68,
+      "El Sauzalito": 9.37,
+      "Enrique Urién": 6.43,
+      "Fontana": 7.47,
+      "Fuerte Esperanza": 8.67,
+      "Gancedo": 10.72,
+      "General Capdevila": 12.82,
+      "General Pinedo": 10.06,
+      "General San Martín": 7.56,
+      "General Vedia": 9.55,
+      "Hermoso Campo": 7.41,
+      "Isla del Cerrito": 8.24,
+      "La Clotilde": 8.43,
+      "La Eduvigis": 7.2,
+      "La Escondida": 7.59,
+      "La Leonesa": 9.01,
+      "La Tigra": 6.48,
+      "La Verde": 5.69,
+      "Laguna Blanca": 10.11,
+      "Laguna Limpia": 6.58,
+      "Lapachito": 9.46,
+      "Las Breñas": 8.96,
+      "Las Garcitas": 6.11,
+      "Las Palmas": 7.36,
+      "Los Frentones": 10.04,
+      "Machagai": 10.13,
+      "Makallé": 7.04,
+      "Margarita Belén": 7.76,
+      "Miraflores": 8.85,
+      "Misión Nueva Pompeya": 9.45,
+      "Napenay": 6.96,
+      "Pampa Almirón": 6.64,
+      "Pampa del Indio": 11.94,
+      "Pampa del Infierno": 8.65,
+      "Presidencia Roca": 9.01,
+      "Presidencia de la Plaza": 7.3,
+      "Puerto Bermejo": 7.73,
+      "Puerto Eva Perón": 5.94,
+      "Puerto Tirol": 7.18,
+      "Puerto Vilelas": 8.28,
+      "Quitilipi": 9.76,
+      "Resistencia": 6.98,
+      "Saenz Peña": 7.97,
+      "Samuhú": 10.15,
+      "San Bernardo": 7.99,
+      "Santa Sylvina": 7.3,
+      "Taco Pozo": 8.96,
+      "Tres Isletas": 8.47,
+      "Villa Berthet": 9.43,
+      "Villa Río Bermejito": 8.31,
+      "Villa Ángela": 9.1
+    }
+  },
+  {
+    "id": "actividad_principal",
+    "label": "Actividad principal (sectores económicos)",
+    "unidad": "trabajadores",
+    "formato": "numero",
+    "tipo": "ranking",
+    "sectores": [
+      "Educación / Salud privada",
+      "Adm. pública / Educación / Salud pública",
+      "Comercio",
+      "Industria",
+      "Agropecuaria / Minería",
+      "Construcción",
+      "Transporte / Almacenamiento",
+      "Hotel / Restaurante",
+      "Electricidad / Gas / Agua",
+      "Otros servicios",
+      "Banca / Finanzas"
+    ],
+    "valores": {
+      "Avia Terai": 1942,
+      "Barranqueras": 21515,
+      "Basail": 1125,
+      "Campo Largo": 3383,
+      "Capitán Solari": 828,
+      "Castelli": 10665,
+      "Charadai": 698,
+      "Charata": 13547,
+      "Chorotis": 467,
+      "Ciervo Petiso": 504,
+      "Colonia Aborigen": 312,
+      "Colonia Benítez": 2263,
+      "Colonia Elisa": 1673,
+      "Colonia Popular": 204,
+      "Colonia Unidas": 1304,
+      "Concepción del Bermejo": 2001,
+      "Corzuela": 3439,
+      "Cote Lai": 538,
+      "Du Graty": 3508,
+      "El Espinillo": 274,
+      "El Sauzalito": 1643,
+      "Enrique Urién": 288,
+      "Fontana": 14743,
+      "Fuerte Esperanza": 1150,
+      "Gancedo": 2071,
+      "General Capdevila": 158,
+      "General Pinedo": 5850,
+      "General San Martín": 11873,
+      "General Vedia": 1078,
+      "Hermoso Campo": 3397,
+      "Isla del Cerrito": 955,
+      "La Clotilde": 1020,
+      "La Eduvigis": 532,
+      "La Escondida": 1478,
+      "La Leonesa": 4010,
+      "La Tigra": 1280,
+      "La Verde": 1029,
+      "Laguna Blanca": 357,
+      "Laguna Limpia": 484,
+      "Lapachito": 492,
+      "Las Breñas": 10860,
+      "Las Garcitas": 1781,
+      "Las Palmas": 2242,
+      "Los Frentones": 2407,
+      "Machagai": 10034,
+      "Makallé": 2068,
+      "Margarita Belén": 3103,
+      "Miraflores": 2782,
+      "Misión Nueva Pompeya": 1245,
+      "Napenay": 878,
+      "Pampa Almirón": 404,
+      "Pampa del Indio": 3794,
+      "Pampa del Infierno": 4191,
+      "Presidencia Roca": 1493,
+      "Presidencia de la Plaza": 4339,
+      "Puerto Bermejo": 634,
+      "Puerto Eva Perón": 183,
+      "Puerto Tirol": 4442,
+      "Puerto Vilelas": 3691,
+      "Quitilipi": 9977,
+      "Resistencia": 123419,
+      "Saenz Peña": 36331,
+      "Samuhú": 369,
+      "San Bernardo": 4259,
+      "Santa Sylvina": 3443,
+      "Taco Pozo": 3415,
+      "Tres Isletas": 7640,
+      "Villa Berthet": 3935,
+      "Villa Río Bermejito": 1850,
+      "Villa Ángela": 17933,
+      "__provincia__": 397220
+    },
+    "ranking": {
+      "Avia Terai": [
+        [
+          "Otros servicios",
+          21.9
+        ],
+        [
+          "Comercio",
+          16.0
+        ],
+        [
+          "Industria",
+          13.5
+        ],
+        [
+          "Construcción",
+          12.5
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          12.3
+        ],
+        [
+          "Agropecuaria / Minería",
+          8.9
+        ],
+        [
+          "Transporte / Almacenamiento",
+          5.1
+        ],
+        [
+          "Educación / Salud privada",
+          4.9
+        ],
+        [
+          "Hotel / Restaurante",
+          2.9
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.3
+        ],
+        [
+          "Banca / Finanzas",
+          0.6
+        ]
+      ],
+      "Barranqueras": [
+        [
+          "Otros servicios",
+          24.5
+        ],
+        [
+          "Comercio",
+          21.7
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          20.0
+        ],
+        [
+          "Construcción",
+          12.9
+        ],
+        [
+          "Educación / Salud privada",
+          6.9
+        ],
+        [
+          "Industria",
+          5.8
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.9
+        ],
+        [
+          "Hotel / Restaurante",
+          2.5
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.2
+        ],
+        [
+          "Agropecuaria / Minería",
+          0.9
+        ],
+        [
+          "Banca / Finanzas",
+          0.7
+        ]
+      ],
+      "Basail": [
+        [
+          "Agropecuaria / Minería",
+          22.3
+        ],
+        [
+          "Otros servicios",
+          18.1
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          17.4
+        ],
+        [
+          "Comercio",
+          13.9
+        ],
+        [
+          "Construcción",
+          11.0
+        ],
+        [
+          "Educación / Salud privada",
+          6.5
+        ],
+        [
+          "Industria",
+          4.7
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.5
+        ],
+        [
+          "Hotel / Restaurante",
+          2.1
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.1
+        ],
+        [
+          "Banca / Finanzas",
+          0.4
+        ]
+      ],
+      "Campo Largo": [
+        [
+          "Otros servicios",
+          19.6
+        ],
+        [
+          "Comercio",
+          17.8
+        ],
+        [
+          "Industria",
+          17.8
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          12.0
+        ],
+        [
+          "Construcción",
+          11.5
+        ],
+        [
+          "Agropecuaria / Minería",
+          11.3
+        ],
+        [
+          "Educación / Salud privada",
+          4.9
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.3
+        ],
+        [
+          "Hotel / Restaurante",
+          2.0
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.5
+        ],
+        [
+          "Banca / Finanzas",
+          0.4
+        ]
+      ],
+      "Capitán Solari": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          32.9
+        ],
+        [
+          "Otros servicios",
+          13.9
+        ],
+        [
+          "Agropecuaria / Minería",
+          13.3
+        ],
+        [
+          "Comercio",
+          11.1
+        ],
+        [
+          "Educación / Salud privada",
+          10.7
+        ],
+        [
+          "Construcción",
+          9.5
+        ],
+        [
+          "Industria",
+          6.5
+        ],
+        [
+          "Hotel / Restaurante",
+          1.0
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.7
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.2
+        ],
+        [
+          "Banca / Finanzas",
+          0.1
+        ]
+      ],
+      "Castelli": [
+        [
+          "Otros servicios",
+          22.2
+        ],
+        [
+          "Comercio",
+          18.9
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          17.4
+        ],
+        [
+          "Construcción",
+          13.0
+        ],
+        [
+          "Educación / Salud privada",
+          9.5
+        ],
+        [
+          "Agropecuaria / Minería",
+          7.9
+        ],
+        [
+          "Industria",
+          6.6
+        ],
+        [
+          "Hotel / Restaurante",
+          2.1
+        ],
+        [
+          "Transporte / Almacenamiento",
+          1.3
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.8
+        ],
+        [
+          "Banca / Finanzas",
+          0.4
+        ]
+      ],
+      "Charadai": [
+        [
+          "Agropecuaria / Minería",
+          38.5
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          18.3
+        ],
+        [
+          "Otros servicios",
+          11.9
+        ],
+        [
+          "Comercio",
+          9.3
+        ],
+        [
+          "Construcción",
+          8.5
+        ],
+        [
+          "Educación / Salud privada",
+          5.9
+        ],
+        [
+          "Industria",
+          4.4
+        ],
+        [
+          "Transporte / Almacenamiento",
+          1.6
+        ],
+        [
+          "Hotel / Restaurante",
+          0.7
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.7
+        ],
+        [
+          "Banca / Finanzas",
+          0.1
+        ]
+      ],
+      "Charata": [
+        [
+          "Otros servicios",
+          25.4
+        ],
+        [
+          "Comercio",
+          22.3
+        ],
+        [
+          "Construcción",
+          11.8
+        ],
+        [
+          "Agropecuaria / Minería",
+          10.5
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          10.3
+        ],
+        [
+          "Educación / Salud privada",
+          6.5
+        ],
+        [
+          "Industria",
+          6.3
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.9
+        ],
+        [
+          "Hotel / Restaurante",
+          2.6
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.0
+        ],
+        [
+          "Banca / Finanzas",
+          0.5
+        ]
+      ],
+      "Chorotis": [
+        [
+          "Agropecuaria / Minería",
+          34.5
+        ],
+        [
+          "Otros servicios",
+          21.2
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          14.3
+        ],
+        [
+          "Construcción",
+          9.2
+        ],
+        [
+          "Comercio",
+          6.4
+        ],
+        [
+          "Educación / Salud privada",
+          5.6
+        ],
+        [
+          "Industria",
+          5.4
+        ],
+        [
+          "Transporte / Almacenamiento",
+          1.7
+        ],
+        [
+          "Hotel / Restaurante",
+          1.1
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.4
+        ],
+        [
+          "Banca / Finanzas",
+          0.2
+        ]
+      ],
+      "Ciervo Petiso": [
+        [
+          "Agropecuaria / Minería",
+          18.5
+        ],
+        [
+          "Otros servicios",
+          18.1
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          17.7
+        ],
+        [
+          "Construcción",
+          16.9
+        ],
+        [
+          "Comercio",
+          13.3
+        ],
+        [
+          "Industria",
+          7.5
+        ],
+        [
+          "Educación / Salud privada",
+          3.8
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          2.8
+        ],
+        [
+          "Hotel / Restaurante",
+          1.2
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.4
+        ],
+        [
+          "Banca / Finanzas",
+          0.0
+        ]
+      ],
+      "Colonia Aborigen": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          25.3
+        ],
+        [
+          "Construcción",
+          18.9
+        ],
+        [
+          "Industria",
+          15.7
+        ],
+        [
+          "Otros servicios",
+          14.1
+        ],
+        [
+          "Comercio",
+          11.5
+        ],
+        [
+          "Educación / Salud privada",
+          9.3
+        ],
+        [
+          "Agropecuaria / Minería",
+          3.8
+        ],
+        [
+          "Hotel / Restaurante",
+          0.6
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.3
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.3
+        ],
+        [
+          "Banca / Finanzas",
+          0.0
+        ]
+      ],
+      "Colonia Benítez": [
+        [
+          "Otros servicios",
+          22.3
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          21.4
+        ],
+        [
+          "Construcción",
+          14.1
+        ],
+        [
+          "Comercio",
+          13.8
+        ],
+        [
+          "Agropecuaria / Minería",
+          9.8
+        ],
+        [
+          "Educación / Salud privada",
+          7.1
+        ],
+        [
+          "Industria",
+          4.5
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.8
+        ],
+        [
+          "Hotel / Restaurante",
+          2.0
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.3
+        ],
+        [
+          "Banca / Finanzas",
+          0.8
+        ]
+      ],
+      "Colonia Elisa": [
+        [
+          "Otros servicios",
+          22.5
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          18.5
+        ],
+        [
+          "Comercio",
+          15.7
+        ],
+        [
+          "Agropecuaria / Minería",
+          12.2
+        ],
+        [
+          "Construcción",
+          11.8
+        ],
+        [
+          "Educación / Salud privada",
+          8.5
+        ],
+        [
+          "Industria",
+          6.9
+        ],
+        [
+          "Hotel / Restaurante",
+          1.7
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.9
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.8
+        ],
+        [
+          "Banca / Finanzas",
+          0.4
+        ]
+      ],
+      "Colonia Popular": [
+        [
+          "Otros servicios",
+          26.0
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          24.0
+        ],
+        [
+          "Agropecuaria / Minería",
+          23.5
+        ],
+        [
+          "Comercio",
+          10.3
+        ],
+        [
+          "Industria",
+          5.4
+        ],
+        [
+          "Construcción",
+          5.4
+        ],
+        [
+          "Hotel / Restaurante",
+          2.0
+        ],
+        [
+          "Educación / Salud privada",
+          1.5
+        ],
+        [
+          "Transporte / Almacenamiento",
+          1.5
+        ],
+        [
+          "Banca / Finanzas",
+          0.5
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.0
+        ]
+      ],
+      "Colonia Unidas": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          25.6
+        ],
+        [
+          "Otros servicios",
+          18.5
+        ],
+        [
+          "Comercio",
+          17.3
+        ],
+        [
+          "Construcción",
+          15.3
+        ],
+        [
+          "Educación / Salud privada",
+          9.5
+        ],
+        [
+          "Industria",
+          6.3
+        ],
+        [
+          "Agropecuaria / Minería",
+          4.4
+        ],
+        [
+          "Hotel / Restaurante",
+          1.8
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.6
+        ],
+        [
+          "Banca / Finanzas",
+          0.4
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.3
+        ]
+      ],
+      "Concepción del Bermejo": [
+        [
+          "Otros servicios",
+          21.1
+        ],
+        [
+          "Comercio",
+          16.4
+        ],
+        [
+          "Construcción",
+          13.7
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          13.6
+        ],
+        [
+          "Agropecuaria / Minería",
+          10.3
+        ],
+        [
+          "Educación / Salud privada",
+          10.1
+        ],
+        [
+          "Industria",
+          8.3
+        ],
+        [
+          "Transporte / Almacenamiento",
+          3.6
+        ],
+        [
+          "Hotel / Restaurante",
+          1.4
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.1
+        ],
+        [
+          "Banca / Finanzas",
+          0.1
+        ]
+      ],
+      "Corzuela": [
+        [
+          "Otros servicios",
+          22.4
+        ],
+        [
+          "Comercio",
+          17.4
+        ],
+        [
+          "Construcción",
+          13.1
+        ],
+        [
+          "Agropecuaria / Minería",
+          12.9
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          12.2
+        ],
+        [
+          "Industria",
+          9.5
+        ],
+        [
+          "Educación / Salud privada",
+          6.3
+        ],
+        [
+          "Transporte / Almacenamiento",
+          3.1
+        ],
+        [
+          "Hotel / Restaurante",
+          1.9
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.0
+        ],
+        [
+          "Banca / Finanzas",
+          0.2
+        ]
+      ],
+      "Cote Lai": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          27.9
+        ],
+        [
+          "Agropecuaria / Minería",
+          25.7
+        ],
+        [
+          "Otros servicios",
+          14.5
+        ],
+        [
+          "Comercio",
+          12.1
+        ],
+        [
+          "Construcción",
+          7.2
+        ],
+        [
+          "Educación / Salud privada",
+          5.0
+        ],
+        [
+          "Industria",
+          4.8
+        ],
+        [
+          "Transporte / Almacenamiento",
+          1.1
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.9
+        ],
+        [
+          "Hotel / Restaurante",
+          0.7
+        ],
+        [
+          "Banca / Finanzas",
+          0.0
+        ]
+      ],
+      "Du Graty": [
+        [
+          "Otros servicios",
+          24.2
+        ],
+        [
+          "Agropecuaria / Minería",
+          18.7
+        ],
+        [
+          "Comercio",
+          18.0
+        ],
+        [
+          "Construcción",
+          11.3
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          8.0
+        ],
+        [
+          "Industria",
+          7.0
+        ],
+        [
+          "Educación / Salud privada",
+          5.7
+        ],
+        [
+          "Transporte / Almacenamiento",
+          4.1
+        ],
+        [
+          "Hotel / Restaurante",
+          1.8
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.8
+        ],
+        [
+          "Banca / Finanzas",
+          0.3
+        ]
+      ],
+      "El Espinillo": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          31.8
+        ],
+        [
+          "Comercio",
+          18.2
+        ],
+        [
+          "Otros servicios",
+          17.5
+        ],
+        [
+          "Construcción",
+          13.1
+        ],
+        [
+          "Educación / Salud privada",
+          6.2
+        ],
+        [
+          "Industria",
+          5.8
+        ],
+        [
+          "Agropecuaria / Minería",
+          5.5
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.5
+        ],
+        [
+          "Hotel / Restaurante",
+          0.4
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.0
+        ],
+        [
+          "Banca / Finanzas",
+          0.0
+        ]
+      ],
+      "El Sauzalito": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          26.0
+        ],
+        [
+          "Otros servicios",
+          23.6
+        ],
+        [
+          "Comercio",
+          14.2
+        ],
+        [
+          "Construcción",
+          10.2
+        ],
+        [
+          "Agropecuaria / Minería",
+          8.6
+        ],
+        [
+          "Educación / Salud privada",
+          8.1
+        ],
+        [
+          "Industria",
+          6.3
+        ],
+        [
+          "Hotel / Restaurante",
+          1.1
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.1
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.7
+        ],
+        [
+          "Banca / Finanzas",
+          0.1
+        ]
+      ],
+      "Enrique Urién": [
+        [
+          "Agropecuaria / Minería",
+          47.9
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          21.9
+        ],
+        [
+          "Otros servicios",
+          10.8
+        ],
+        [
+          "Comercio",
+          6.9
+        ],
+        [
+          "Construcción",
+          5.9
+        ],
+        [
+          "Educación / Salud privada",
+          3.1
+        ],
+        [
+          "Industria",
+          1.4
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.0
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.7
+        ],
+        [
+          "Hotel / Restaurante",
+          0.3
+        ],
+        [
+          "Banca / Finanzas",
+          0.0
+        ]
+      ],
+      "Fontana": [
+        [
+          "Otros servicios",
+          23.3
+        ],
+        [
+          "Comercio",
+          21.8
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          17.5
+        ],
+        [
+          "Construcción",
+          16.3
+        ],
+        [
+          "Industria",
+          7.9
+        ],
+        [
+          "Educación / Salud privada",
+          4.9
+        ],
+        [
+          "Transporte / Almacenamiento",
+          3.5
+        ],
+        [
+          "Hotel / Restaurante",
+          3.0
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.9
+        ],
+        [
+          "Agropecuaria / Minería",
+          0.7
+        ],
+        [
+          "Banca / Finanzas",
+          0.3
+        ]
+      ],
+      "Fuerte Esperanza": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          22.1
+        ],
+        [
+          "Otros servicios",
+          20.5
+        ],
+        [
+          "Agropecuaria / Minería",
+          15.0
+        ],
+        [
+          "Comercio",
+          12.2
+        ],
+        [
+          "Construcción",
+          11.4
+        ],
+        [
+          "Educación / Salud privada",
+          9.3
+        ],
+        [
+          "Industria",
+          6.3
+        ],
+        [
+          "Hotel / Restaurante",
+          1.6
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.1
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.4
+        ],
+        [
+          "Banca / Finanzas",
+          0.1
+        ]
+      ],
+      "Gancedo": [
+        [
+          "Agropecuaria / Minería",
+          23.2
+        ],
+        [
+          "Otros servicios",
+          20.0
+        ],
+        [
+          "Comercio",
+          17.6
+        ],
+        [
+          "Construcción",
+          10.2
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          8.8
+        ],
+        [
+          "Industria",
+          8.1
+        ],
+        [
+          "Educación / Salud privada",
+          4.7
+        ],
+        [
+          "Transporte / Almacenamiento",
+          3.6
+        ],
+        [
+          "Hotel / Restaurante",
+          2.8
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.7
+        ],
+        [
+          "Banca / Finanzas",
+          0.1
+        ]
+      ],
+      "General Capdevila": [
+        [
+          "Agropecuaria / Minería",
+          32.3
+        ],
+        [
+          "Construcción",
+          15.2
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          13.9
+        ],
+        [
+          "Otros servicios",
+          13.3
+        ],
+        [
+          "Comercio",
+          10.1
+        ],
+        [
+          "Industria",
+          5.7
+        ],
+        [
+          "Hotel / Restaurante",
+          4.4
+        ],
+        [
+          "Educación / Salud privada",
+          3.2
+        ],
+        [
+          "Transporte / Almacenamiento",
+          1.9
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.0
+        ],
+        [
+          "Banca / Finanzas",
+          0.0
+        ]
+      ],
+      "General Pinedo": [
+        [
+          "Otros servicios",
+          22.7
+        ],
+        [
+          "Comercio",
+          16.0
+        ],
+        [
+          "Agropecuaria / Minería",
+          13.7
+        ],
+        [
+          "Construcción",
+          13.6
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          11.9
+        ],
+        [
+          "Industria",
+          7.2
+        ],
+        [
+          "Educación / Salud privada",
+          7.1
+        ],
+        [
+          "Transporte / Almacenamiento",
+          4.2
+        ],
+        [
+          "Hotel / Restaurante",
+          2.4
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.7
+        ],
+        [
+          "Banca / Finanzas",
+          0.4
+        ]
+      ],
+      "General San Martín": [
+        [
+          "Otros servicios",
+          23.0
+        ],
+        [
+          "Comercio",
+          18.9
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          17.3
+        ],
+        [
+          "Construcción",
+          12.9
+        ],
+        [
+          "Educación / Salud privada",
+          9.0
+        ],
+        [
+          "Agropecuaria / Minería",
+          7.6
+        ],
+        [
+          "Industria",
+          6.0
+        ],
+        [
+          "Hotel / Restaurante",
+          2.1
+        ],
+        [
+          "Transporte / Almacenamiento",
+          1.7
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.9
+        ],
+        [
+          "Banca / Finanzas",
+          0.4
+        ]
+      ],
+      "General Vedia": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          24.6
+        ],
+        [
+          "Otros servicios",
+          18.9
+        ],
+        [
+          "Construcción",
+          13.5
+        ],
+        [
+          "Comercio",
+          13.1
+        ],
+        [
+          "Agropecuaria / Minería",
+          12.0
+        ],
+        [
+          "Industria",
+          7.4
+        ],
+        [
+          "Educación / Salud privada",
+          5.9
+        ],
+        [
+          "Hotel / Restaurante",
+          1.8
+        ],
+        [
+          "Transporte / Almacenamiento",
+          1.5
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.3
+        ],
+        [
+          "Banca / Finanzas",
+          0.1
+        ]
+      ],
+      "Hermoso Campo": [
+        [
+          "Otros servicios",
+          22.6
+        ],
+        [
+          "Agropecuaria / Minería",
+          20.2
+        ],
+        [
+          "Comercio",
+          17.0
+        ],
+        [
+          "Construcción",
+          12.5
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          10.6
+        ],
+        [
+          "Educación / Salud privada",
+          5.2
+        ],
+        [
+          "Industria",
+          4.8
+        ],
+        [
+          "Transporte / Almacenamiento",
+          3.6
+        ],
+        [
+          "Hotel / Restaurante",
+          2.3
+        ],
+        [
+          "Banca / Finanzas",
+          0.6
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.5
+        ]
+      ],
+      "Isla del Cerrito": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          31.1
+        ],
+        [
+          "Otros servicios",
+          16.4
+        ],
+        [
+          "Comercio",
+          12.4
+        ],
+        [
+          "Agropecuaria / Minería",
+          12.0
+        ],
+        [
+          "Construcción",
+          8.6
+        ],
+        [
+          "Industria",
+          5.8
+        ],
+        [
+          "Educación / Salud privada",
+          5.5
+        ],
+        [
+          "Hotel / Restaurante",
+          4.8
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          2.6
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.7
+        ],
+        [
+          "Banca / Finanzas",
+          0.0
+        ]
+      ],
+      "La Clotilde": [
+        [
+          "Agropecuaria / Minería",
+          19.1
+        ],
+        [
+          "Otros servicios",
+          18.2
+        ],
+        [
+          "Comercio",
+          16.3
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          15.9
+        ],
+        [
+          "Construcción",
+          14.8
+        ],
+        [
+          "Educación / Salud privada",
+          7.1
+        ],
+        [
+          "Industria",
+          4.1
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.0
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.3
+        ],
+        [
+          "Hotel / Restaurante",
+          1.2
+        ],
+        [
+          "Banca / Finanzas",
+          0.1
+        ]
+      ],
+      "La Eduvigis": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          25.8
+        ],
+        [
+          "Agropecuaria / Minería",
+          19.5
+        ],
+        [
+          "Otros servicios",
+          18.6
+        ],
+        [
+          "Construcción",
+          10.9
+        ],
+        [
+          "Comercio",
+          9.2
+        ],
+        [
+          "Educación / Salud privada",
+          6.0
+        ],
+        [
+          "Industria",
+          5.6
+        ],
+        [
+          "Transporte / Almacenamiento",
+          1.9
+        ],
+        [
+          "Hotel / Restaurante",
+          1.7
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.8
+        ],
+        [
+          "Banca / Finanzas",
+          0.0
+        ]
+      ],
+      "La Escondida": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          24.8
+        ],
+        [
+          "Otros servicios",
+          17.0
+        ],
+        [
+          "Industria",
+          15.6
+        ],
+        [
+          "Comercio",
+          14.0
+        ],
+        [
+          "Educación / Salud privada",
+          11.0
+        ],
+        [
+          "Construcción",
+          9.7
+        ],
+        [
+          "Agropecuaria / Minería",
+          3.0
+        ],
+        [
+          "Hotel / Restaurante",
+          1.8
+        ],
+        [
+          "Transporte / Almacenamiento",
+          1.6
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.1
+        ],
+        [
+          "Banca / Finanzas",
+          0.3
+        ]
+      ],
+      "La Leonesa": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          22.8
+        ],
+        [
+          "Otros servicios",
+          21.9
+        ],
+        [
+          "Comercio",
+          18.1
+        ],
+        [
+          "Construcción",
+          14.0
+        ],
+        [
+          "Educación / Salud privada",
+          7.1
+        ],
+        [
+          "Agropecuaria / Minería",
+          5.9
+        ],
+        [
+          "Industria",
+          5.7
+        ],
+        [
+          "Hotel / Restaurante",
+          1.9
+        ],
+        [
+          "Transporte / Almacenamiento",
+          1.2
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.0
+        ],
+        [
+          "Banca / Finanzas",
+          0.3
+        ]
+      ],
+      "La Tigra": [
+        [
+          "Otros servicios",
+          21.0
+        ],
+        [
+          "Comercio",
+          17.3
+        ],
+        [
+          "Agropecuaria / Minería",
+          16.6
+        ],
+        [
+          "Construcción",
+          15.5
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          13.6
+        ],
+        [
+          "Industria",
+          6.7
+        ],
+        [
+          "Educación / Salud privada",
+          4.7
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.5
+        ],
+        [
+          "Hotel / Restaurante",
+          1.4
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.6
+        ],
+        [
+          "Banca / Finanzas",
+          0.0
+        ]
+      ],
+      "La Verde": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          26.6
+        ],
+        [
+          "Otros servicios",
+          17.0
+        ],
+        [
+          "Comercio",
+          15.3
+        ],
+        [
+          "Industria",
+          11.9
+        ],
+        [
+          "Educación / Salud privada",
+          11.4
+        ],
+        [
+          "Construcción",
+          10.8
+        ],
+        [
+          "Agropecuaria / Minería",
+          4.2
+        ],
+        [
+          "Hotel / Restaurante",
+          1.3
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.9
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.8
+        ],
+        [
+          "Banca / Finanzas",
+          0.0
+        ]
+      ],
+      "Laguna Blanca": [
+        [
+          "Otros servicios",
+          27.7
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          20.2
+        ],
+        [
+          "Construcción",
+          12.0
+        ],
+        [
+          "Comercio",
+          11.8
+        ],
+        [
+          "Agropecuaria / Minería",
+          10.1
+        ],
+        [
+          "Industria",
+          8.4
+        ],
+        [
+          "Educación / Salud privada",
+          5.9
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.8
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.8
+        ],
+        [
+          "Banca / Finanzas",
+          0.3
+        ],
+        [
+          "Hotel / Restaurante",
+          0.0
+        ]
+      ],
+      "Laguna Limpia": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          33.9
+        ],
+        [
+          "Comercio",
+          16.3
+        ],
+        [
+          "Agropecuaria / Minería",
+          15.5
+        ],
+        [
+          "Otros servicios",
+          14.0
+        ],
+        [
+          "Construcción",
+          8.1
+        ],
+        [
+          "Educación / Salud privada",
+          5.8
+        ],
+        [
+          "Industria",
+          4.1
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.4
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.4
+        ],
+        [
+          "Hotel / Restaurante",
+          0.4
+        ],
+        [
+          "Banca / Finanzas",
+          0.0
+        ]
+      ],
+      "Lapachito": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          24.2
+        ],
+        [
+          "Otros servicios",
+          18.1
+        ],
+        [
+          "Industria",
+          17.7
+        ],
+        [
+          "Construcción",
+          12.0
+        ],
+        [
+          "Comercio",
+          10.8
+        ],
+        [
+          "Educación / Salud privada",
+          7.9
+        ],
+        [
+          "Agropecuaria / Minería",
+          6.7
+        ],
+        [
+          "Transporte / Almacenamiento",
+          1.4
+        ],
+        [
+          "Hotel / Restaurante",
+          0.8
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.4
+        ],
+        [
+          "Banca / Finanzas",
+          0.0
+        ]
+      ],
+      "Las Breñas": [
+        [
+          "Otros servicios",
+          24.7
+        ],
+        [
+          "Comercio",
+          19.4
+        ],
+        [
+          "Construcción",
+          13.6
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          11.0
+        ],
+        [
+          "Agropecuaria / Minería",
+          10.5
+        ],
+        [
+          "Industria",
+          7.8
+        ],
+        [
+          "Educación / Salud privada",
+          7.1
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.4
+        ],
+        [
+          "Hotel / Restaurante",
+          2.4
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.8
+        ],
+        [
+          "Banca / Finanzas",
+          0.3
+        ]
+      ],
+      "Las Garcitas": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          22.4
+        ],
+        [
+          "Otros servicios",
+          21.2
+        ],
+        [
+          "Comercio",
+          14.9
+        ],
+        [
+          "Construcción",
+          13.9
+        ],
+        [
+          "Educación / Salud privada",
+          8.8
+        ],
+        [
+          "Agropecuaria / Minería",
+          8.7
+        ],
+        [
+          "Industria",
+          7.0
+        ],
+        [
+          "Hotel / Restaurante",
+          1.8
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.8
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.3
+        ],
+        [
+          "Banca / Finanzas",
+          0.2
+        ]
+      ],
+      "Las Palmas": [
+        [
+          "Otros servicios",
+          22.5
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          22.3
+        ],
+        [
+          "Comercio",
+          13.9
+        ],
+        [
+          "Construcción",
+          13.4
+        ],
+        [
+          "Agropecuaria / Minería",
+          9.3
+        ],
+        [
+          "Educación / Salud privada",
+          8.4
+        ],
+        [
+          "Industria",
+          5.9
+        ],
+        [
+          "Hotel / Restaurante",
+          2.1
+        ],
+        [
+          "Transporte / Almacenamiento",
+          1.1
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.9
+        ],
+        [
+          "Banca / Finanzas",
+          0.1
+        ]
+      ],
+      "Los Frentones": [
+        [
+          "Otros servicios",
+          20.6
+        ],
+        [
+          "Agropecuaria / Minería",
+          20.4
+        ],
+        [
+          "Comercio",
+          16.4
+        ],
+        [
+          "Industria",
+          12.4
+        ],
+        [
+          "Construcción",
+          10.4
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          10.2
+        ],
+        [
+          "Educación / Salud privada",
+          4.4
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.9
+        ],
+        [
+          "Hotel / Restaurante",
+          2.0
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.4
+        ],
+        [
+          "Banca / Finanzas",
+          0.0
+        ]
+      ],
+      "Machagai": [
+        [
+          "Otros servicios",
+          23.5
+        ],
+        [
+          "Comercio",
+          18.9
+        ],
+        [
+          "Industria",
+          18.8
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          10.7
+        ],
+        [
+          "Construcción",
+          10.1
+        ],
+        [
+          "Agropecuaria / Minería",
+          7.3
+        ],
+        [
+          "Educación / Salud privada",
+          6.3
+        ],
+        [
+          "Hotel / Restaurante",
+          1.9
+        ],
+        [
+          "Transporte / Almacenamiento",
+          1.4
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.8
+        ],
+        [
+          "Banca / Finanzas",
+          0.3
+        ]
+      ],
+      "Makallé": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          20.8
+        ],
+        [
+          "Otros servicios",
+          18.2
+        ],
+        [
+          "Comercio",
+          14.5
+        ],
+        [
+          "Construcción",
+          14.2
+        ],
+        [
+          "Educación / Salud privada",
+          9.3
+        ],
+        [
+          "Agropecuaria / Minería",
+          8.9
+        ],
+        [
+          "Industria",
+          8.1
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.8
+        ],
+        [
+          "Hotel / Restaurante",
+          1.6
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.5
+        ],
+        [
+          "Banca / Finanzas",
+          0.1
+        ]
+      ],
+      "Margarita Belén": [
+        [
+          "Otros servicios",
+          22.3
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          19.0
+        ],
+        [
+          "Construcción",
+          15.9
+        ],
+        [
+          "Comercio",
+          14.3
+        ],
+        [
+          "Agropecuaria / Minería",
+          8.4
+        ],
+        [
+          "Industria",
+          7.5
+        ],
+        [
+          "Educación / Salud privada",
+          7.1
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.7
+        ],
+        [
+          "Hotel / Restaurante",
+          1.5
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.9
+        ],
+        [
+          "Banca / Finanzas",
+          0.3
+        ]
+      ],
+      "Miraflores": [
+        [
+          "Otros servicios",
+          24.5
+        ],
+        [
+          "Comercio",
+          18.5
+        ],
+        [
+          "Construcción",
+          15.7
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          14.2
+        ],
+        [
+          "Agropecuaria / Minería",
+          10.0
+        ],
+        [
+          "Industria",
+          7.9
+        ],
+        [
+          "Educación / Salud privada",
+          5.7
+        ],
+        [
+          "Hotel / Restaurante",
+          1.5
+        ],
+        [
+          "Transporte / Almacenamiento",
+          1.2
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.5
+        ],
+        [
+          "Banca / Finanzas",
+          0.1
+        ]
+      ],
+      "Misión Nueva Pompeya": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          26.7
+        ],
+        [
+          "Otros servicios",
+          20.7
+        ],
+        [
+          "Comercio",
+          16.9
+        ],
+        [
+          "Educación / Salud privada",
+          10.8
+        ],
+        [
+          "Construcción",
+          10.6
+        ],
+        [
+          "Industria",
+          6.4
+        ],
+        [
+          "Agropecuaria / Minería",
+          3.6
+        ],
+        [
+          "Hotel / Restaurante",
+          1.8
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.5
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.9
+        ],
+        [
+          "Banca / Finanzas",
+          0.1
+        ]
+      ],
+      "Napenay": [
+        [
+          "Agropecuaria / Minería",
+          25.2
+        ],
+        [
+          "Otros servicios",
+          20.5
+        ],
+        [
+          "Comercio",
+          14.2
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          13.2
+        ],
+        [
+          "Construcción",
+          11.7
+        ],
+        [
+          "Industria",
+          6.4
+        ],
+        [
+          "Educación / Salud privada",
+          3.8
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.8
+        ],
+        [
+          "Hotel / Restaurante",
+          1.4
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.6
+        ],
+        [
+          "Banca / Finanzas",
+          0.2
+        ]
+      ],
+      "Pampa Almirón": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          26.5
+        ],
+        [
+          "Otros servicios",
+          24.0
+        ],
+        [
+          "Agropecuaria / Minería",
+          17.6
+        ],
+        [
+          "Comercio",
+          11.9
+        ],
+        [
+          "Construcción",
+          7.9
+        ],
+        [
+          "Industria",
+          5.4
+        ],
+        [
+          "Educación / Salud privada",
+          4.5
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.2
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.7
+        ],
+        [
+          "Hotel / Restaurante",
+          0.2
+        ],
+        [
+          "Banca / Finanzas",
+          0.0
+        ]
+      ],
+      "Pampa del Indio": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          20.4
+        ],
+        [
+          "Otros servicios",
+          18.6
+        ],
+        [
+          "Comercio",
+          16.0
+        ],
+        [
+          "Construcción",
+          14.7
+        ],
+        [
+          "Agropecuaria / Minería",
+          13.2
+        ],
+        [
+          "Educación / Salud privada",
+          8.3
+        ],
+        [
+          "Industria",
+          5.4
+        ],
+        [
+          "Transporte / Almacenamiento",
+          1.3
+        ],
+        [
+          "Hotel / Restaurante",
+          1.3
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.7
+        ],
+        [
+          "Banca / Finanzas",
+          0.1
+        ]
+      ],
+      "Pampa del Infierno": [
+        [
+          "Otros servicios",
+          22.6
+        ],
+        [
+          "Comercio",
+          19.4
+        ],
+        [
+          "Construcción",
+          12.2
+        ],
+        [
+          "Agropecuaria / Minería",
+          12.0
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          10.4
+        ],
+        [
+          "Industria",
+          9.3
+        ],
+        [
+          "Educación / Salud privada",
+          6.3
+        ],
+        [
+          "Transporte / Almacenamiento",
+          4.1
+        ],
+        [
+          "Hotel / Restaurante",
+          2.5
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.7
+        ],
+        [
+          "Banca / Finanzas",
+          0.4
+        ]
+      ],
+      "Presidencia Roca": [
+        [
+          "Otros servicios",
+          22.4
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          17.3
+        ],
+        [
+          "Construcción",
+          16.6
+        ],
+        [
+          "Agropecuaria / Minería",
+          16.1
+        ],
+        [
+          "Comercio",
+          13.3
+        ],
+        [
+          "Educación / Salud privada",
+          5.9
+        ],
+        [
+          "Industria",
+          5.5
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.1
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.9
+        ],
+        [
+          "Hotel / Restaurante",
+          0.9
+        ],
+        [
+          "Banca / Finanzas",
+          0.0
+        ]
+      ],
+      "Presidencia de la Plaza": [
+        [
+          "Otros servicios",
+          23.1
+        ],
+        [
+          "Comercio",
+          17.3
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          14.9
+        ],
+        [
+          "Industria",
+          13.6
+        ],
+        [
+          "Construcción",
+          10.3
+        ],
+        [
+          "Agropecuaria / Minería",
+          9.0
+        ],
+        [
+          "Educación / Salud privada",
+          7.2
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.1
+        ],
+        [
+          "Hotel / Restaurante",
+          1.2
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.9
+        ],
+        [
+          "Banca / Finanzas",
+          0.3
+        ]
+      ],
+      "Puerto Bermejo": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          33.6
+        ],
+        [
+          "Otros servicios",
+          20.8
+        ],
+        [
+          "Agropecuaria / Minería",
+          13.6
+        ],
+        [
+          "Comercio",
+          13.4
+        ],
+        [
+          "Construcción",
+          8.5
+        ],
+        [
+          "Industria",
+          4.1
+        ],
+        [
+          "Educación / Salud privada",
+          3.2
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.4
+        ],
+        [
+          "Hotel / Restaurante",
+          0.9
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.3
+        ],
+        [
+          "Banca / Finanzas",
+          0.2
+        ]
+      ],
+      "Puerto Eva Perón": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          54.6
+        ],
+        [
+          "Agropecuaria / Minería",
+          11.5
+        ],
+        [
+          "Otros servicios",
+          9.3
+        ],
+        [
+          "Comercio",
+          6.6
+        ],
+        [
+          "Industria",
+          5.5
+        ],
+        [
+          "Construcción",
+          4.9
+        ],
+        [
+          "Educación / Salud privada",
+          4.4
+        ],
+        [
+          "Hotel / Restaurante",
+          2.2
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.5
+        ],
+        [
+          "Banca / Finanzas",
+          0.5
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.0
+        ]
+      ],
+      "Puerto Tirol": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          20.7
+        ],
+        [
+          "Otros servicios",
+          19.3
+        ],
+        [
+          "Comercio",
+          16.1
+        ],
+        [
+          "Industria",
+          14.6
+        ],
+        [
+          "Construcción",
+          12.8
+        ],
+        [
+          "Educación / Salud privada",
+          6.4
+        ],
+        [
+          "Agropecuaria / Minería",
+          3.4
+        ],
+        [
+          "Hotel / Restaurante",
+          2.6
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.0
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.6
+        ],
+        [
+          "Banca / Finanzas",
+          0.5
+        ]
+      ],
+      "Puerto Vilelas": [
+        [
+          "Otros servicios",
+          21.5
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          21.4
+        ],
+        [
+          "Comercio",
+          18.6
+        ],
+        [
+          "Construcción",
+          14.6
+        ],
+        [
+          "Agropecuaria / Minería",
+          7.0
+        ],
+        [
+          "Industria",
+          6.3
+        ],
+        [
+          "Educación / Salud privada",
+          4.4
+        ],
+        [
+          "Transporte / Almacenamiento",
+          3.0
+        ],
+        [
+          "Hotel / Restaurante",
+          1.9
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.0
+        ],
+        [
+          "Banca / Finanzas",
+          0.3
+        ]
+      ],
+      "Quitilipi": [
+        [
+          "Otros servicios",
+          21.7
+        ],
+        [
+          "Comercio",
+          18.4
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          14.8
+        ],
+        [
+          "Industria",
+          13.2
+        ],
+        [
+          "Construcción",
+          10.5
+        ],
+        [
+          "Educación / Salud privada",
+          8.8
+        ],
+        [
+          "Agropecuaria / Minería",
+          7.3
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.0
+        ],
+        [
+          "Hotel / Restaurante",
+          2.0
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.9
+        ],
+        [
+          "Banca / Finanzas",
+          0.4
+        ]
+      ],
+      "Resistencia": [
+        [
+          "Otros servicios",
+          25.6
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          22.9
+        ],
+        [
+          "Comercio",
+          20.8
+        ],
+        [
+          "Construcción",
+          9.6
+        ],
+        [
+          "Educación / Salud privada",
+          8.0
+        ],
+        [
+          "Industria",
+          4.5
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.7
+        ],
+        [
+          "Hotel / Restaurante",
+          2.5
+        ],
+        [
+          "Banca / Finanzas",
+          1.3
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.2
+        ],
+        [
+          "Agropecuaria / Minería",
+          0.7
+        ]
+      ],
+      "Saenz Peña": [
+        [
+          "Otros servicios",
+          23.5
+        ],
+        [
+          "Comercio",
+          22.7
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          16.5
+        ],
+        [
+          "Construcción",
+          11.2
+        ],
+        [
+          "Educación / Salud privada",
+          8.1
+        ],
+        [
+          "Industria",
+          6.0
+        ],
+        [
+          "Agropecuaria / Minería",
+          4.1
+        ],
+        [
+          "Transporte / Almacenamiento",
+          3.1
+        ],
+        [
+          "Hotel / Restaurante",
+          2.5
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.5
+        ],
+        [
+          "Banca / Finanzas",
+          0.7
+        ]
+      ],
+      "Samuhú": [
+        [
+          "Adm. pública / Educación / Salud pública",
+          40.9
+        ],
+        [
+          "Agropecuaria / Minería",
+          14.9
+        ],
+        [
+          "Otros servicios",
+          13.3
+        ],
+        [
+          "Comercio",
+          12.7
+        ],
+        [
+          "Construcción",
+          7.3
+        ],
+        [
+          "Educación / Salud privada",
+          3.5
+        ],
+        [
+          "Industria",
+          3.5
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.9
+        ],
+        [
+          "Hotel / Restaurante",
+          1.4
+        ],
+        [
+          "Transporte / Almacenamiento",
+          0.5
+        ],
+        [
+          "Banca / Finanzas",
+          0.0
+        ]
+      ],
+      "San Bernardo": [
+        [
+          "Otros servicios",
+          22.5
+        ],
+        [
+          "Comercio",
+          15.4
+        ],
+        [
+          "Agropecuaria / Minería",
+          15.3
+        ],
+        [
+          "Construcción",
+          13.9
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          13.8
+        ],
+        [
+          "Industria",
+          7.9
+        ],
+        [
+          "Educación / Salud privada",
+          5.9
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.4
+        ],
+        [
+          "Hotel / Restaurante",
+          1.9
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.8
+        ],
+        [
+          "Banca / Finanzas",
+          0.3
+        ]
+      ],
+      "Santa Sylvina": [
+        [
+          "Otros servicios",
+          21.9
+        ],
+        [
+          "Agropecuaria / Minería",
+          17.5
+        ],
+        [
+          "Comercio",
+          16.4
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          14.6
+        ],
+        [
+          "Educación / Salud privada",
+          9.7
+        ],
+        [
+          "Construcción",
+          7.8
+        ],
+        [
+          "Industria",
+          5.0
+        ],
+        [
+          "Transporte / Almacenamiento",
+          3.8
+        ],
+        [
+          "Hotel / Restaurante",
+          2.4
+        ],
+        [
+          "Banca / Finanzas",
+          0.5
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.4
+        ]
+      ],
+      "Taco Pozo": [
+        [
+          "Otros servicios",
+          25.9
+        ],
+        [
+          "Comercio",
+          18.2
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          14.2
+        ],
+        [
+          "Construcción",
+          11.4
+        ],
+        [
+          "Agropecuaria / Minería",
+          10.8
+        ],
+        [
+          "Industria",
+          7.3
+        ],
+        [
+          "Educación / Salud privada",
+          7.2
+        ],
+        [
+          "Hotel / Restaurante",
+          2.5
+        ],
+        [
+          "Transporte / Almacenamiento",
+          1.4
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.9
+        ],
+        [
+          "Banca / Finanzas",
+          0.3
+        ]
+      ],
+      "Tres Isletas": [
+        [
+          "Otros servicios",
+          21.9
+        ],
+        [
+          "Comercio",
+          16.3
+        ],
+        [
+          "Agropecuaria / Minería",
+          15.7
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          12.9
+        ],
+        [
+          "Construcción",
+          12.9
+        ],
+        [
+          "Industria",
+          8.0
+        ],
+        [
+          "Educación / Salud privada",
+          7.4
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.5
+        ],
+        [
+          "Hotel / Restaurante",
+          1.4
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.6
+        ],
+        [
+          "Banca / Finanzas",
+          0.3
+        ]
+      ],
+      "Villa Berthet": [
+        [
+          "Otros servicios",
+          23.8
+        ],
+        [
+          "Comercio",
+          16.7
+        ],
+        [
+          "Construcción",
+          14.5
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          12.8
+        ],
+        [
+          "Agropecuaria / Minería",
+          10.6
+        ],
+        [
+          "Educación / Salud privada",
+          9.1
+        ],
+        [
+          "Industria",
+          7.4
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.4
+        ],
+        [
+          "Hotel / Restaurante",
+          1.5
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.8
+        ],
+        [
+          "Banca / Finanzas",
+          0.4
+        ]
+      ],
+      "Villa Río Bermejito": [
+        [
+          "Otros servicios",
+          21.5
+        ],
+        [
+          "Comercio",
+          18.6
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          16.6
+        ],
+        [
+          "Construcción",
+          15.2
+        ],
+        [
+          "Agropecuaria / Minería",
+          11.2
+        ],
+        [
+          "Educación / Salud privada",
+          6.5
+        ],
+        [
+          "Industria",
+          6.5
+        ],
+        [
+          "Hotel / Restaurante",
+          1.8
+        ],
+        [
+          "Transporte / Almacenamiento",
+          1.0
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.0
+        ],
+        [
+          "Banca / Finanzas",
+          0.0
+        ]
+      ],
+      "Villa Ángela": [
+        [
+          "Otros servicios",
+          24.9
+        ],
+        [
+          "Comercio",
+          20.2
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          14.5
+        ],
+        [
+          "Construcción",
+          11.0
+        ],
+        [
+          "Educación / Salud privada",
+          8.0
+        ],
+        [
+          "Industria",
+          7.6
+        ],
+        [
+          "Agropecuaria / Minería",
+          7.3
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.8
+        ],
+        [
+          "Hotel / Restaurante",
+          2.5
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          0.8
+        ],
+        [
+          "Banca / Finanzas",
+          0.5
+        ]
+      ],
+      "__provincia__": [
+        [
+          "Otros servicios",
+          23.6
+        ],
+        [
+          "Comercio",
+          19.5
+        ],
+        [
+          "Adm. pública / Educación / Salud pública",
+          18.2
+        ],
+        [
+          "Construcción",
+          11.5
+        ],
+        [
+          "Educación / Salud privada",
+          7.5
+        ],
+        [
+          "Industria",
+          6.9
+        ],
+        [
+          "Agropecuaria / Minería",
+          6.2
+        ],
+        [
+          "Transporte / Almacenamiento",
+          2.6
+        ],
+        [
+          "Hotel / Restaurante",
+          2.3
+        ],
+        [
+          "Electricidad / Gas / Agua",
+          1.1
+        ],
+        [
+          "Banca / Finanzas",
+          0.7
+        ]
+      ]
+    }
+  },
+  {
+    "id": "tasa_actividad",
+    "label": "Tasa de actividad",
+    "unidad": "%",
+    "formato": "porcentaje",
+    "tipo": "valor",
+    "valores": {
+      "__provincia__": 59.62,
+      "Avia Terai": 53.91,
+      "Barranqueras": 61.65,
+      "Basail": 54.75,
+      "Campo Largo": 56.62,
+      "Capitán Solari": 55.8,
+      "Castelli": 59.33,
+      "Charadai": 52.08,
+      "Charata": 63.44,
+      "Chorotis": 55.87,
+      "Ciervo Petiso": 60.15,
+      "Colonia Aborigen": 49.39,
+      "Colonia Benítez": 63.69,
+      "Colonia Elisa": 56.18,
+      "Colonia Popular": 64.32,
+      "Colonia Unidas": 54.11,
+      "Concepción del Bermejo": 57.32,
+      "Corzuela": 54.29,
+      "Cote Lai": 52.63,
+      "Du Graty": 59.9,
+      "El Espinillo": 47.64,
+      "El Sauzalito": 49.55,
+      "Enrique Urién": 64.36,
+      "Fontana": 62.64,
+      "Fuerte Esperanza": 53.23,
+      "Gancedo": 59.39,
+      "General Capdevila": 61.95,
+      "General Pinedo": 57.84,
+      "General San Martín": 57.81,
+      "General Vedia": 58.76,
+      "Hermoso Campo": 63.74,
+      "Isla del Cerrito": 66.19,
+      "La Clotilde": 50.13,
+      "La Eduvigis": 50.31,
+      "La Escondida": 55.66,
+      "La Leonesa": 55.73,
+      "La Tigra": 49.37,
+      "La Verde": 56.35,
+      "Laguna Blanca": 57.25,
+      "Laguna Limpia": 49.57,
+      "Lapachito": 59.18,
+      "Las Breñas": 58.9,
+      "Las Garcitas": 54.21,
+      "Las Palmas": 55.05,
+      "Los Frentones": 56.3,
+      "Machagai": 55.77,
+      "Makallé": 57.26,
+      "Margarita Belén": 59.3,
+      "Miraflores": 55.39,
+      "Misión Nueva Pompeya": 51.72,
+      "Napenay": 55.19,
+      "Pampa Almirón": 46.1,
+      "Pampa del Indio": 42.2,
+      "Pampa del Infierno": 61.38,
+      "Presidencia Roca": 51.7,
+      "Presidencia de la Plaza": 56.38,
+      "Puerto Bermejo": 53.71,
+      "Puerto Eva Perón": 57.03,
+      "Puerto Tirol": 60.2,
+      "Puerto Vilelas": 61.54,
+      "Quitilipi": 55.72,
+      "Resistencia": 64.45,
+      "Saenz Peña": 59.23,
+      "Samuhú": 41.87,
+      "San Bernardo": 54.99,
+      "Santa Sylvina": 60.76,
+      "Taco Pozo": 57.8,
+      "Tres Isletas": 53.8,
+      "Villa Berthet": 51.55,
+      "Villa Río Bermejito": 47.55,
+      "Villa Ángela": 60.47
+    }
+  },
+  {
+    "id": "tasa_empleo",
+    "label": "Tasa de empleo",
+    "unidad": "%",
+    "formato": "porcentaje",
+    "tipo": "valor",
+    "valores": {
+      "__provincia__": 55.71,
+      "Avia Terai": 50.92,
+      "Barranqueras": 56.49,
+      "Basail": 50.32,
+      "Campo Largo": 52.97,
+      "Capitán Solari": 52.74,
+      "Castelli": 56.1,
+      "Charadai": 49.69,
+      "Charata": 60.41,
+      "Chorotis": 53.27,
+      "Ciervo Petiso": 58.46,
+      "Colonia Aborigen": 46.75,
+      "Colonia Benítez": 61.0,
+      "Colonia Elisa": 52.71,
+      "Colonia Popular": 61.59,
+      "Colonia Unidas": 51.54,
+      "Concepción del Bermejo": 54.4,
+      "Corzuela": 51.29,
+      "Cote Lai": 50.08,
+      "Du Graty": 57.71,
+      "El Espinillo": 46.12,
+      "El Sauzalito": 45.45,
+      "Enrique Urién": 61.07,
+      "Fontana": 57.88,
+      "Fuerte Esperanza": 50.25,
+      "Gancedo": 56.07,
+      "General Capdevila": 57.55,
+      "General Pinedo": 54.12,
+      "General San Martín": 53.88,
+      "General Vedia": 56.38,
+      "Hermoso Campo": 60.46,
+      "Isla del Cerrito": 63.42,
+      "La Clotilde": 47.45,
+      "La Eduvigis": 48.4,
+      "La Escondida": 52.42,
+      "La Leonesa": 52.58,
+      "La Tigra": 46.6,
+      "La Verde": 54.43,
+      "Laguna Blanca": 55.47,
+      "Laguna Limpia": 45.78,
+      "Lapachito": 56.42,
+      "Las Breñas": 55.75,
+      "Las Garcitas": 50.61,
+      "Las Palmas": 51.36,
+      "Los Frentones": 54.1,
+      "Machagai": 52.89,
+      "Makallé": 54.43,
+      "Margarita Belén": 56.4,
+      "Miraflores": 52.04,
+      "Misión Nueva Pompeya": 48.44,
+      "Napenay": 51.21,
+      "Pampa Almirón": 43.7,
+      "Pampa del Indio": 40.02,
+      "Pampa del Infierno": 58.68,
+      "Presidencia Roca": 48.69,
+      "Presidencia de la Plaza": 53.58,
+      "Puerto Bermejo": 51.66,
+      "Puerto Eva Perón": 55.5,
+      "Puerto Tirol": 55.58,
+      "Puerto Vilelas": 56.34,
+      "Quitilipi": 52.26,
+      "Resistencia": 59.62,
+      "Saenz Peña": 55.09,
+      "Samuhú": 40.42,
+      "San Bernardo": 52.17,
+      "Santa Sylvina": 57.73,
+      "Taco Pozo": 54.8,
+      "Tres Isletas": 50.97,
+      "Villa Berthet": 48.07,
+      "Villa Río Bermejito": 44.05,
+      "Villa Ángela": 56.72
+    }
+  },
+  {
+    "id": "tasa_desocupacion",
+    "label": "Tasa de desocupación",
+    "unidad": "%",
+    "formato": "porcentaje",
+    "tipo": "valor",
+    "valores": {
+      "__provincia__": 6.56,
+      "Avia Terai": 5.55,
+      "Barranqueras": 8.37,
+      "Basail": 8.09,
+      "Campo Largo": 6.45,
+      "Capitán Solari": 5.48,
+      "Castelli": 5.45,
+      "Charadai": 4.6,
+      "Charata": 4.78,
+      "Chorotis": 4.65,
+      "Ciervo Petiso": 2.8,
+      "Colonia Aborigen": 5.36,
+      "Colonia Benítez": 4.22,
+      "Colonia Elisa": 6.17,
+      "Colonia Popular": 4.24,
+      "Colonia Unidas": 4.74,
+      "Concepción del Bermejo": 5.09,
+      "Corzuela": 5.53,
+      "Cote Lai": 4.85,
+      "Du Graty": 3.65,
+      "El Espinillo": 3.18,
+      "El Sauzalito": 8.28,
+      "Enrique Urién": 5.11,
+      "Fontana": 7.6,
+      "Fuerte Esperanza": 5.6,
+      "Gancedo": 5.59,
+      "General Capdevila": 7.11,
+      "General Pinedo": 6.43,
+      "General San Martín": 6.8,
+      "General Vedia": 4.06,
+      "Hermoso Campo": 5.16,
+      "Isla del Cerrito": 4.18,
+      "La Clotilde": 5.35,
+      "La Eduvigis": 3.78,
+      "La Escondida": 5.83,
+      "La Leonesa": 5.65,
+      "La Tigra": 5.62,
+      "La Verde": 3.41,
+      "Laguna Blanca": 3.11,
+      "Laguna Limpia": 7.65,
+      "Lapachito": 4.67,
+      "Las Breñas": 5.35,
+      "Las Garcitas": 6.64,
+      "Las Palmas": 6.7,
+      "Los Frentones": 3.9,
+      "Machagai": 5.16,
+      "Makallé": 4.94,
+      "Margarita Belén": 4.9,
+      "Miraflores": 6.05,
+      "Misión Nueva Pompeya": 6.33,
+      "Napenay": 7.2,
+      "Pampa Almirón": 5.22,
+      "Pampa del Indio": 5.18,
+      "Pampa del Infierno": 4.39,
+      "Presidencia Roca": 5.82,
+      "Presidencia de la Plaza": 4.97,
+      "Puerto Bermejo": 3.8,
+      "Puerto Eva Perón": 2.69,
+      "Puerto Tirol": 7.68,
+      "Puerto Vilelas": 8.45,
+      "Quitilipi": 6.21,
+      "Resistencia": 7.49,
+      "Saenz Peña": 6.99,
+      "Samuhú": 3.47,
+      "San Bernardo": 5.13,
+      "Santa Sylvina": 5.0,
+      "Taco Pozo": 5.18,
+      "Tres Isletas": 5.26,
+      "Villa Berthet": 6.75,
+      "Villa Río Bermejito": 7.37,
+      "Villa Ángela": 6.21
+    }
+  }
+]
