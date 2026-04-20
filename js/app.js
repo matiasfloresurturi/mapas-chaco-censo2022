@@ -5,6 +5,7 @@
 
 const GEOJSON_URL   = "data/localidades.geojson";
 const IND_URL       = "data/indicadores.json";
+const MASK_URL      = "data/chaco_mask.geojson";
 const PROV_KEY      = "__provincia__";
 const N_LEYENDA     = 6;
 
@@ -25,6 +26,18 @@ async function init() {
     fetch(GEOJSON_URL).then(r => r.json()),
     fetch(IND_URL).then(r => r.json()),
   ]);
+  const maskData = await fetch(MASK_URL).then(r => r.json());
+
+  // Máscara: cubre todo lo que está fuera de Chaco con fondo blanco
+  L.geoJSON(maskData, {
+    style: {
+      fillColor: "#f4f6f8",
+      fillOpacity: 1,
+      color: "#f4f6f8",
+      weight: 0,
+    },
+    interactive: false,
+  }).addTo(map);
 
   indMap = Object.fromEntries(indicadores.map(i => [i.id, i]));
   poblarSelector();
